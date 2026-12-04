@@ -5,26 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anatata · дневник</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0c0d0f">
+<meta name="theme-color" content="#ffe8f4">
 <link rel="icon" type="image/png" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Anatata">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0d0f;--ink:#e9e8e6;--mut:#8d8f93;--line:rgba(255,255,255,.09);--card:rgba(255,255,255,.045);--amber:#e9b872;--red:#e5483d;--serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif}
+:root{color-scheme:light;--bg:#ffe8f4;--ink:#3b2233;--mut:#8a6a7c;--line:rgba(176,70,115,.17);--card:rgba(255,255,255,.6);--amber:#c63a75;--red:#d9382f;--serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);min-height:100vh;display:flex}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:
-radial-gradient(ellipse 60% 50% at 85% 0%,rgba(200,200,205,.20),transparent 70%),
-radial-gradient(ellipse 70% 60% at 0% 100%,rgba(0,0,0,.9),transparent 70%),
-radial-gradient(circle 420px at 78% 112%,#050505 0 60%,transparent 61%),
-linear-gradient(160deg,#2b2c2f 0%,#17181a 45%,#0c0d0f 100%)}
-aside{width:236px;flex:none;padding:34px 22px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;border-right:1px solid var(--line);backdrop-filter:blur(14px);background:rgba(10,10,12,.45)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse 72% 68% at 50% 52%,#fff 0%,#fff3f8 42%,#ffdbe8 78%,#fbc3d6 100%),#ffe8f4}
+aside{width:236px;flex:none;padding:34px 22px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;border-right:1px solid var(--line);backdrop-filter:blur(14px);background:rgba(255,255,255,.5)}
 .logo{font:italic 34px var(--serif);display:flex;align-items:center;gap:8px;margin-bottom:34px}
 .logo i{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red);animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.25}}
@@ -44,39 +40,39 @@ h2{font:400 28px var(--serif);margin-bottom:12px}
 button,input,select{font:inherit;color:inherit}
 button{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;cursor:pointer;transition:.2s}
 button:hover{border-color:var(--amber)}
-button.pri{background:var(--amber);color:#17140e;border-color:var(--amber);font-weight:600}
+button.pri{background:var(--amber);color:#fff;border-color:var(--amber);font-weight:600}
 button.x{padding:2px 9px;color:var(--mut)}
-input,select{background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:9px 12px;min-width:0}
+input,select{background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:12px;padding:9px 12px;min-width:0}
 input:focus,select:focus,button:focus-visible{outline:2px solid var(--amber);outline-offset:1px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
 .row>input{flex:1;min-width:120px}
 .scale{display:flex;gap:6px;margin-top:8px}.scale button{width:40px;padding:8px 0}
-.scale .on,.chip.on{background:var(--amber);color:#17140e;border-color:var(--amber)}
+.scale .on,.chip.on{background:var(--amber);color:#fff;border-color:var(--amber)}
 .item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .item:last-child{border:0}.item .t{flex:1}.done .t{text-decoration:line-through;color:var(--mut)}
 .chip{display:inline-block;padding:3px 10px;border-radius:99px;border:1px solid var(--line);font-size:12px;color:var(--mut);margin:2px 4px 2px 0}
-.chip.due{border-color:var(--amber);color:var(--amber)}.chip.late{border-color:var(--red);color:var(--red)}.chip.ok{color:#9ec79b;border-color:#5b7a58}
+.chip.due{border-color:var(--amber);color:var(--amber)}.chip.late{border-color:var(--red);color:var(--red)}.chip.ok{color:#2f7d52;border-color:#86c3a0}
 .bar{height:5px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--amber)}
 .hab{display:grid;grid-template-columns:200px repeat(14,1fr) 60px;gap:4px;align-items:center;padding:6px 0}
 .dot{aspect-ratio:1;max-width:26px;border-radius:50%;border:1px solid var(--line);cursor:pointer;background:none;padding:0}
 .dot.on{background:var(--amber);border-color:var(--amber)}
-.quote{font:italic 26px/1.25 var(--serif);color:#cfcfd1}
+.quote{font:italic 26px/1.25 var(--serif);color:#6b4a5c}
 .empty{color:var(--mut);padding:8px 0}
 svg text{fill:var(--mut);font-size:10px}
 @media(max-width:900px){body{flex-direction:column}aside{width:100%;height:auto;position:static;flex-direction:row;flex-wrap:wrap;gap:6px;padding:14px}nav{display:flex;flex-wrap:wrap}.logo{margin:0 12px 0 0}.foot{margin:0 0 0 auto;flex-direction:row}main{padding:26px 18px}[class*=s]{grid-column:span 12!important}.hab{grid-template-columns:120px repeat(14,1fr) 40px}.big{font-size:80px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.c{background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 24px 50px -28px #000}
-.hero{border-radius:28px;padding:44px 48px 34px;margin-bottom:22px;background-size:cover;background-position:center 45%;border:1px solid var(--line);box-shadow:0 30px 60px -30px #000}
-.hero .sub{margin:0;color:#c9c9cb}
+.c{background:linear-gradient(180deg,rgba(255,255,255,.82),rgba(255,255,255,.52));box-shadow:inset 0 1px 0 #fff,0 24px 50px -30px rgba(190,70,120,.38)}
+.hero{border-radius:28px;padding:44px 48px 34px;margin-bottom:22px;background-size:cover;background-position:center 45%;border:1px solid var(--line);box-shadow:0 30px 60px -32px rgba(190,70,120,.45)}
+.hero .sub{margin:0;color:#7a5a6c}
 label.btn{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;cursor:pointer;font-size:13px;transition:.2s}
 label.btn:hover{border-color:var(--amber)}
 .bk{display:flex;gap:22px;align-items:flex-start}
-.cv{width:118px;flex:none;aspect-ratio:2/3;border-radius:8px;object-fit:cover;box-shadow:0 22px 34px -14px #000,0 0 0 1px rgba(255,255,255,.1)}
-.cv.ph{display:grid;place-items:center;background:#1c1d20;font:italic 44px var(--serif);color:var(--amber)}
+.cv{width:118px;flex:none;aspect-ratio:2/3;border-radius:8px;object-fit:cover;box-shadow:0 22px 34px -14px rgba(150,50,100,.5),0 0 0 1px rgba(176,70,115,.15)}
+.cv.ph{display:grid;place-items:center;background:#ffd9e8;font:italic 44px var(--serif);color:var(--amber)}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;justify-items:center}
 .cal .wd{font-size:12px;color:var(--mut);padding:4px 0}
-.cd{width:100%;max-width:50px;aspect-ratio:1;border-radius:50%;padding:3px;border:0;cursor:pointer;background:conic-gradient(var(--amber) var(--f),rgba(255,255,255,.09) 0)}
-.cd b{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#15161a;font-weight:500;font-size:13px}
+.cd{width:100%;max-width:50px;aspect-ratio:1;border-radius:50%;padding:3px;border:0;cursor:pointer;background:conic-gradient(var(--amber) var(--f),rgba(190,80,125,.16) 0)}
+.cd b{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#fff6fa;font-weight:500;font-size:13px}
 .cd.td b{color:var(--amber)}.cd.fut{opacity:.4}.cd.sel{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--amber)}
 .mh{display:flex;align-items:center;gap:10px;margin-bottom:16px}.mh h2{flex:1;margin:0;text-transform:capitalize}
 .hc .hh{display:flex;gap:14px;align-items:center}.hc .hn{font:400 22px/1.1 var(--serif)}
@@ -90,18 +86,21 @@ label.btn:hover{border-color:var(--amber)}
 .pin{break-inside:avoid;margin-bottom:14px;border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--line);cursor:zoom-in}
 .pin img{width:100%;display:block;filter:grayscale(.25) contrast(1.05);transition:transform .5s,filter .5s}
 .pin:hover img{transform:scale(1.05);filter:none}
-.pin .x{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.6)}
-.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:grid;place-items:center;z-index:9;cursor:zoom-out}
-.lb img{max-height:92vh;max-width:92vw;border-radius:14px}
+.pin .x{position:absolute;top:8px;right:8px;background:rgba(255,255,255,.85)}
+.lb{position:fixed;inset:0;background:rgba(255,232,244,.93);display:grid;place-items:center;z-index:9;cursor:zoom-out}
+.lb img{max-height:92vh;max-width:92vw;border-radius:14px;box-shadow:0 30px 70px -20px rgba(150,50,100,.55)}
 .kan{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.kc{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:120px}
+.kc{background:rgba(255,255,255,.45);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:120px}
 .kc h3{font:400 18px var(--serif);margin:0 0 8px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px;font-size:13px;word-break:break-word}
 .lead .r2{display:flex;gap:4px;margin-top:8px}.lead button{padding:2px 9px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tabs button{border-radius:99px;padding:7px 16px}.tabs .on{background:var(--amber);color:#17140e;border-color:var(--amber)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tabs button{border-radius:99px;padding:7px 16px}.tabs .on{background:var(--amber);color:#fff;border-color:var(--amber)}
 .res{display:flex;gap:28px;flex-wrap:wrap;margin-top:16px}.res b{display:block;font:400 54px/1 var(--serif);color:var(--amber)}
-.tpl{white-space:pre-wrap;color:#cfcfd1;font-size:14px;margin:8px 0}
+.tpl{white-space:pre-wrap;color:#6b4a5c;font-size:14px;margin:8px 0}
 @media(max-width:900px){.kan{grid-template-columns:1fr}}
+.item .dot{width:26px;flex:none;background:rgba(255,255,255,.7)}.item .dot.on{background:var(--amber)}
+.sub{text-transform:none}.sub::first-letter,.mh h2::first-letter,.cap::first-letter{text-transform:uppercase}.mh h2{text-transform:none}
+.sk{flex-wrap:wrap}.dl{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border:1px solid var(--line);border-radius:99px;font-size:12px;color:var(--mut);cursor:pointer;background:rgba(255,255,255,.6);transition:.2s}.dl input{accent-color:var(--amber)}.dl:has(input:checked){background:var(--amber);border-color:var(--amber);color:#fff}.dl:has(input:checked) input{accent-color:#fff}
 </style>
 </head>
 <body>
@@ -129,7 +128,7 @@ const fmt=s=>new Date(s+'T12:00:00').toLocaleDateString('ru',{day:'numeric',mont
 const def=()=>({exam:'2027-11-01',mood:{},energy:{},focus:{},tasks:[],batches:[],
 habits:[{n:'Английский, 30 минут',a:'после завтрака',g:7,log:{}},{n:'Повторение в Quizlet',a:'утром с кофе',g:7,log:{}},{n:'Словацкий, 15 минут',a:'вечером с чаем',g:5,log:{}},{n:'SAT, один блок задач',a:'после обеда',g:5,log:{}},{n:'TOEFL, эссе или говорение',a:'днём',g:3,log:{}},{n:'Дизайн карточек, час',a:'вечером',g:4,log:{}},{n:'Чтение, 10 страниц',a:'перед сном',g:7,log:{}}],
 scores:[{ex:'SAT',date:'2026-10-15',v:850}],targets:{SAT:'',TOEFL:''},
-books:[{t:'Atomic Habits',a:'James Clear',p:0,tot:0},{t:'Обед, согревающий душу',a:'Ким Чжи Юн',p:0,tot:0}],world:[],design:[],board:[],biz:{cases:[],niches:[],leads:[],income:[],plan:{},out:{},goal:'',price:'',cur:'₽',rr:15,pr:20}});
+books:[{t:'Atomic Habits',a:'James Clear',p:0,tot:0},{t:'Обед, согревающий душу',a:'Ким Чжи Юн',p:0,tot:0}],world:[],design:[],board:[],satm:{},biz:{cases:[],niches:[],leads:[],income:[],plan:{},out:{},goal:'',price:'',cur:'₽',rr:15,pr:20}});
 let S;try{S=Object.assign(def(),JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){S=def()}
 if(!S.v2){if(S.habits.every(h=>!Object.keys(h.log).length))S.habits=def().habits;S.v2=1}S.habits.forEach(h=>{if(!h.g)h.g=7});
 const save=()=>{S.ts=Date.now();try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}push();render()};
@@ -146,7 +145,7 @@ function home(){
  const t=today(),h=new Date().getHours(),g=h<5?'Доброй ночи':h<12?'Доброе утро':h<18?'Добрый день':'Добрый вечер';
  const left=diff(S.exam,t),due=dueList();
  const tasks=S.tasks.map((x,i)=>({...x,i})).filter(x=>!x.done||x.day===t);
- return `<div class="hero" style="background-image:linear-gradient(90deg,rgba(12,13,15,.94) 22%,rgba(12,13,15,.3)),url(${IMG.la})"><h1>${g},<br><em>Anatata</em></h1>
+ return `<div class="hero" style="background-image:linear-gradient(90deg,rgba(255,243,248,.97) 24%,rgba(255,214,230,.6)),url(${IMG.la})"><h1>${g},<br><em>Anatata</em></h1>
  <p class="sub">${new Date().toLocaleDateString('ru',{weekday:'long',day:'numeric',month:'long'})}</p></div>
  <div class="grid">
  <div class="c s5"><div class="mut">До экзаменов в ноябре 2027</div><div class="big">${left>0?left:0}</div>
@@ -184,9 +183,9 @@ function chart(ex,max){
  const W=420,H=130,x=i=>pts.length>1?30+i*(W-60)/(pts.length-1):W/2,y=v=>H-24-(v/max)*(H-40);
  const tg=+S.targets[ex];
  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="динамика ${ex}">
- ${tg?`<line x1="0" x2="${W}" y1="${y(tg)}" y2="${y(tg)}" stroke="#e9b872" stroke-dasharray="4 5" opacity=".6"/><text x="4" y="${y(tg)-4}">цель ${tg}</text>`:''}
- <polyline fill="none" stroke="#e9e8e6" stroke-width="1.6" points="${pts.map((p,i)=>x(i)+','+y(p.v)).join(' ')}"/>
- ${pts.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="4" fill="#e9b872"/><text x="${x(i)-10}" y="${H-6}">${fmt(p.date)}</text><text x="${x(i)-8}" y="${y(p.v)-9}">${p.v}</text>`).join('')}</svg>`}
+ ${tg?`<line x1="0" x2="${W}" y1="${y(tg)}" y2="${y(tg)}" stroke="#c63a75" stroke-dasharray="4 5" opacity=".6"/><text x="4" y="${y(tg)-4}">цель ${tg}</text>`:''}
+ <polyline fill="none" stroke="#3b2233" stroke-width="1.6" points="${pts.map((p,i)=>x(i)+','+y(p.v)).join(' ')}"/>
+ ${pts.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="4" fill="#c63a75"/><text x="${x(i)-10}" y="${H-6}">${fmt(p.date)}</text><text x="${x(i)-8}" y="${y(p.v)-9}">${p.v}</text>`).join('')}</svg>`}
 function exams(){
  const card=(ex,max,name)=>{const l=S.scores.map((s,i)=>({...s,i})).filter(s=>s.ex===ex).sort((a,b)=>a.date<b.date?-1:1),last=l[l.length-1],tg=+S.targets[ex],first=l[0];
  const pr=last&&tg&&tg>first.v?Math.max(0,Math.min(100,(last.v-first.v)/(tg-first.v)*100)):0;
@@ -197,7 +196,14 @@ function exams(){
  <div style="margin:14px 0">${chart(ex,max)}</div>
  <div class="row"><input type="date" id="d${ex}" value="${today()}" style="flex:none"><input type="number" id="v${ex}" max="${max}" placeholder="Результат пробника"><button class="pri" onclick="addScore('${ex}',${max})">Записать</button></div>
  ${l.slice().reverse().map(s=>`<div class="item"><span class="t">${fmt(s.date)}</span><b>${s.v}</b><button class="x" onclick="S.scores.splice(${s.i},1);save()">×</button></div>`).join('')}</div>`};
- return `<h1>SAT и TOEFL</h1><p class="sub">Оба экзамена в ноябре 2027</p><div class="grid">${card('SAT',1600,'SAT')}${card('TOEFL',120,'TOEFL iBT')}</div>`}
+ return `<h1>SAT и TOEFL</h1><p class="sub">Оба экзамена в ноябре 2027</p><div class="grid">${card('SAT',1600,'SAT')}${card('TOEFL',120,'TOEFL iBT')}</div>${satMath()}`}
+const SM=[['Algebra',['Linear equations in one variable','Linear equations in two variables','Linear functions','Systems of two linear equations in two variables','Linear inequalities in one or two variables']],['Advanced Math',['Equivalent expressions','Nonlinear equations in one variable and systems of equations in two variables','Nonlinear functions']],['Problem-Solving and Data Analysis',['Ratios, rates, proportional relationships, and units','Percentages','One-variable data: distributions and measures of center and spread','Two-variable data: models and scatterplots','Probability and conditional probability','Inference from sample statistics and margin of error','Evaluating statistical claims: observational studies and experiments']],['Geometry and Trigonometry',['Area and volume','Lines, angles, and triangles','Right triangles and trigonometry','Circles']]];
+const SD=['Easy','Medium','Hard'];
+function satMath(){const M=S.satm||(S.satm={});let all=0,done=0;
+ const cards=SM.map((d,di)=>{let n=0;const t=d[1].length*3;d[1].forEach((_,si)=>SD.forEach((_,k)=>{if(M[di+'-'+si+'-'+k])n++}));all+=t;done+=n;
+  return `<div class="c s12"><div class="mh" style="margin-bottom:6px"><h2>${d[0]}</h2><span class="mut sm">${n} из ${t}</span></div><div class="bar" style="margin:0 0 8px"><i style="width:${n/t*100}%"></i></div>
+  ${d[1].map((sk,si)=>`<div class="item sk"><span class="t">${sk}</span>${SD.map((l,k)=>{const key=di+'-'+si+'-'+k;return `<label class="dl"><input type="checkbox" ${M[key]?'checked':''} onchange="S.satm['${key}']=this.checked?1:0;save()"><span>${l}</span></label>`}).join('')}</div>`).join('')}</div>`}).join('');
+ return `<div class="grid" style="margin-top:18px"><div class="c s12"><h2>SAT Math: темы из банка вопросов College Board</h2><div class="mut sm">Отмечай галочкой каждый уровень сложности, который проработала. Всего ${done} из ${all} (${Math.round(done/all*100)}%).</div><div class="bar"><i style="width:${done/all*100}%"></i></div></div>${cards}</div>`}
 function addScore(ex,max){const v=+get('v'+ex);if(!v||v>max)return;S.scores.push({ex,date:get('d'+ex)||today(),v});save()}
 
 const ST=['идея','в работе','готово','продано'];
@@ -247,7 +253,7 @@ function dMoney(){const b=BZ(),I=b.income,cur=b.cur||'',t=today();
  const ms=Array.from({length:6},(_,i)=>{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-5+i);return iso(d).slice(0,7)});
  const sums=ms.map(m=>I.filter(x=>x.d.slice(0,7)===m).reduce((a,x)=>a+x.v,0)),mx=Math.max(1,...sums,+b.goal||0),cur_=sums[5],g=+b.goal||0;
  const W=480,H=160,bw=44,y=v=>H-26-v/mx*(H-46);
- const svg=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Доход по месяцам">${g?`<line x1="0" x2="${W}" y1="${y(g)}" y2="${y(g)}" stroke="#e9b872" stroke-dasharray="4 5" opacity=".6"/><text x="2" y="${y(g)-4}">цель ${g}</text>`:''}${sums.map((v,i)=>{const x=20+i*76;return `<rect x="${x}" y="${y(v)}" width="${bw}" height="${H-26-y(v)}" rx="6" fill="${i===5?'#e9b872':'#8d8f93'}" opacity="${v?1:.25}"/><text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${new Date(ms[i]+'-01T12:00:00').toLocaleDateString('ru',{month:'short'})}</text>${v?`<text x="${x+bw/2}" y="${y(v)-5}" text-anchor="middle">${v}</text>`:''}`}).join('')}</svg>`;
+ const svg=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Доход по месяцам">${g?`<line x1="0" x2="${W}" y1="${y(g)}" y2="${y(g)}" stroke="#c63a75" stroke-dasharray="4 5" opacity=".6"/><text x="2" y="${y(g)-4}">цель ${g}</text>`:''}${sums.map((v,i)=>{const x=20+i*76;return `<rect x="${x}" y="${y(v)}" width="${bw}" height="${H-26-y(v)}" rx="6" fill="${i===5?'#c63a75':'#e8b4cb'}" opacity="${v?1:.25}"/><text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${new Date(ms[i]+'-01T12:00:00').toLocaleDateString('ru',{month:'short'})}</text>${v?`<text x="${x+bw/2}" y="${y(v)-5}" text-anchor="middle">${v}</text>`:''}`}).join('')}</svg>`;
  return `<div class="grid"><div class="c s7"><h2>Доход по месяцам</h2>${svg}</div>
  <div class="c s5"><div class="mut">В этом месяце</div><div class="big" style="font-size:72px">${cur_} <span class="mut" style="font-size:30px">${esc(cur)}</span></div>
  <div class="row sm mut">Цель на месяц <input type="number" value="${b.goal}" onchange="BZ().goal=this.value;save()" style="flex:none;width:110px"> Валюта <input value="${esc(cur)}" onchange="BZ().cur=this.value;save()" style="flex:none;width:60px"></div>${g?`<div class="bar"><i style="width:${Math.min(100,cur_/g*100)}%"></i></div>`:''}</div>
@@ -290,7 +296,7 @@ function addPhoto(e){[...e.target.files].forEach(f=>shrink(f,560,u=>{S.board.pus
 let cm=0,sel=today(),zoom=null,PICS=[];
 const wkStart=()=>addD(today(),-((new Date().getDay()+6)%7));
 function best(h){let b=0,c=0,p=null;Object.keys(h.log).sort().forEach(d=>{c=p&&diff(d,p)==1?c+1:1;if(c>b)b=c;p=d});return b}
-function ring(p,sz){const r=sz/2-5,c=2*Math.PI*r,h=sz/2;return `<svg width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}"><circle cx="${h}" cy="${h}" r="${r}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="4"/><circle cx="${h}" cy="${h}" r="${r}" fill="none" stroke="#e9b872" stroke-width="4" stroke-linecap="round" stroke-dasharray="${c*p} ${c}" transform="rotate(-90 ${h} ${h})"/><text x="50%" y="53%" text-anchor="middle" dominant-baseline="middle" style="fill:#e9e8e6;font-size:13px">${Math.round(p*100)}%</text></svg>`}
+function ring(p,sz){const r=sz/2-5,c=2*Math.PI*r,h=sz/2;return `<svg width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}"><circle cx="${h}" cy="${h}" r="${r}" fill="none" stroke="rgba(190,80,125,.18)" stroke-width="4"/><circle cx="${h}" cy="${h}" r="${r}" fill="none" stroke="#c63a75" stroke-width="4" stroke-linecap="round" stroke-dasharray="${c*p} ${c}" transform="rotate(-90 ${h} ${h})"/><text x="50%" y="53%" text-anchor="middle" dominant-baseline="middle" style="fill:#3b2233;font-size:13px">${Math.round(p*100)}%</text></svg>`}
 function habits(){
  const t=today(),H=S.habits,ws=wkStart(),now=new Date();
  const base=new Date(now.getFullYear(),now.getMonth()+cm,1),y=base.getFullYear(),m=base.getMonth(),first=(base.getDay()+6)%7,nd=new Date(y,m+1,0).getDate();
@@ -305,7 +311,7 @@ function habits(){
  <div class="c s7"><div class="mh"><h2>${base.toLocaleDateString('ru',{month:'long',year:'numeric'})}</h2><button onclick="cm--;render()" aria-label="назад">‹</button><button onclick="cm=0;sel=today();render()">Сегодня</button><button onclick="cm++;render()" aria-label="вперёд">›</button></div>
   <div class="cal">${['пн','вт','ср','чт','пт','сб','вс'].map(d=>`<span class="wd">${d}</span>`).join('')}${cells}</div>
   <p class="mut sm" style="margin-top:16px">Идеальных дней в этом месяце: <b style="color:var(--amber)">${full}</b>. Нажми на день, чтобы отметить привычки задним числом.</p></div>
- <div class="c s5"><h2 style="text-transform:capitalize">${new Date(sel+'T12:00:00').toLocaleDateString('ru',{weekday:'long',day:'numeric',month:'long'})}</h2>
+ <div class="c s5"><h2 class="cap">${new Date(sel+'T12:00:00').toLocaleDateString('ru',{weekday:'long',day:'numeric',month:'long'})}</h2>
   <div class="bar" style="margin:0 0 8px"><i style="width:${H.length?sd/H.length*100:0}%"></i></div><div class="mut sm" style="margin-bottom:8px">Сделано ${sd} из ${H.length}</div>
   ${H.map((h,i)=>`<div class="item ${h.log[sel]?'done':''}"><button class="dot ${h.log[sel]?'on':''}" onclick="tog(${i},'${sel}')" aria-label="отметить"></button><span class="t">${esc(h.n)}<br><span class="mut sm">${esc(h.a||'')}</span></span></div>`).join('')}</div>
  ${H.map((h,i)=>{const c30=Object.keys(h.log).filter(d=>diff(t,d)>=0&&diff(t,d)<30).length,p=Math.min(1,c30/Math.max(1,h.g*30/7)),wd=Object.keys(h.log).filter(d=>d>=ws&&d<=t).length;
@@ -357,7 +363,7 @@ async function fbConnect(){
  }catch(e){cloudMsg='Ошибка: '+(e.message||e);render()}}
 function cloud(){return `<h1>Облако</h1><p class="sub">Необязательно: нужно, чтобы дневник был одинаковым на компьютере и телефоне</p>
  <div class="grid"><div class="c s7"><h2>Подключение</h2><p class="mut sm">Вставь сюда настройки Firebase (блок firebaseConfig из консоли Firebase), как описано в гайде.</p>
- <textarea id="fbc" rows="7" placeholder='{"apiKey":"...","authDomain":"...","projectId":"...","appId":"..."}' style="width:100%;margin-top:10px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:10px;color:inherit;font:13px monospace">${esc(localStorage.getItem(CFG)||'')}</textarea>
+ <textarea id="fbc" rows="7" placeholder='{"apiKey":"...","authDomain":"...","projectId":"...","appId":"..."}' style="width:100%;margin-top:10px;background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:12px;padding:10px;color:inherit;font:13px monospace">${esc(localStorage.getItem(CFG)||'')}</textarea>
  <div class="row"><button class="pri" onclick="fbConnect()">Подключить и войти через Google</button>${fbUser?'<button onclick="FB.auth.signOut()">Выйти</button><button onclick="pull(false)">Забрать из облака</button><button onclick="push()">Отправить в облако</button>':''}</div>
  <p class="sm" style="margin-top:12px;color:var(--amber)">${esc(cloudMsg||'Не подключено')}</p></div>
  <div class="c s5"><h2>Что синхронизируется</h2><p class="mut sm">Записи, привычки, слова, воронка и доходы. Фото на доске, обложки книг и картинки кейсов остаются на том устройстве, где ты их загрузила. Настройки Firebase нужно вставить на каждом устройстве один раз.</p></div></div>`}
