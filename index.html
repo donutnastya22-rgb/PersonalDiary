@@ -101,6 +101,95 @@ label.btn:hover{border-color:var(--amber)}
 .item .dot{width:26px;flex:none;background:rgba(255,255,255,.7)}.item .dot.on{background:var(--amber)}
 .sub{text-transform:none}.sub::first-letter,.mh h2::first-letter,.cap::first-letter{text-transform:uppercase}.mh h2{text-transform:none}
 .sk{flex-wrap:wrap}.dl{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border:1px solid var(--line);border-radius:99px;font-size:12px;color:var(--mut);cursor:pointer;background:rgba(255,255,255,.6);transition:.2s}.dl input{accent-color:var(--amber)}.dl:has(input:checked){background:var(--amber);border-color:var(--amber);color:#fff}.dl:has(input:checked) input{accent-color:#fff}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}.sg .c{padding:18px 20px}.sg b{display:block;font:400 42px/1 var(--serif);color:var(--ink)}.sg span{color:var(--mut);font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{text-align:left;padding:22px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.88),rgba(255,255,255,.5));border:1px solid var(--line);cursor:pointer;transition:.25s;box-shadow:inset 0 1px 0 #fff,0 18px 40px -28px rgba(190,70,120,.55)}
+.tile:hover{transform:translateY(-3px);border-color:var(--amber)}.tile h3{font:400 28px var(--serif);margin:0 0 6px}.tile p{margin:0}
+.tile.lead{grid-column:span 3;display:flex;align-items:center;gap:24px;padding:32px 36px;background:linear-gradient(120deg,#c63a75,#ee7fb0);border:0;color:#fff;box-shadow:0 28px 50px -26px rgba(198,58,117,.8)}
+.tile.lead h3{font-size:clamp(34px,4vw,54px)}.tile.lead p{color:rgba(255,255,255,.88)}
+.go{margin-left:auto;background:#fff;color:var(--amber);border-radius:99px;padding:14px 32px;font-weight:600;font-size:16px}
+.g{padding:26px 30px}.gh{display:flex;gap:16px;align-items:center;color:var(--mut);font-size:14px}.gh span:nth-child(2){flex:1;color:var(--amber);font-weight:600}.gh span:nth-child(3){font:400 26px var(--serif);color:var(--ink)}
+.tbw{height:8px;border-radius:9px;background:rgba(190,80,125,.15);margin:14px 0 28px;overflow:hidden}.tbw i{display:block;height:100%;background:linear-gradient(90deg,#ee7fb0,#c63a75);border-radius:9px}
+.gq{text-align:center;margin-bottom:28px}.gq .hl{color:var(--mut);font-size:14px}.gw{font:400 clamp(42px,5.4vw,72px)/1.05 var(--serif);margin-top:8px}.gw.sen{font-size:clamp(26px,3vw,40px);line-height:1.25}.gw u{text-decoration:none;border-bottom:3px solid var(--amber);margin:0 4px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gopt{display:flex;gap:14px;align-items:center;padding:20px 22px;font-size:18px;text-align:left;border-radius:18px;background:rgba(255,255,255,.8);transition:.15s}
+.gopt kbd{font:600 12px var(--sans);width:26px;height:26px;border-radius:9px;display:grid;place-items:center;background:rgba(190,80,125,.12);color:var(--amber);flex:none}
+.gopt.ok{background:#dff3e6;border-color:#59b07a}.gopt.bad{background:#ffe0e0;border-color:#e0686a}.lock{pointer-events:none}
+.fb{margin-top:18px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.7);border:1px solid var(--line)}.fb.ok{border-color:#59b07a}.fb.bad{border-color:#e0686a}
+.ti{width:100%;font:400 30px var(--serif);text-align:center;padding:16px;border-radius:18px}
+.lt{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:14px}.lt button{padding:6px 12px;font-size:16px}
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.pc{min-height:88px;padding:12px;border-radius:16px;font-size:17px;background:rgba(255,255,255,.8)}
+.pc.sel{border-color:var(--amber);background:#fff;box-shadow:0 0 0 2px var(--amber)}.pc.done{background:#dff3e6;border-color:#59b07a;opacity:.5;pointer-events:none}.pc.wrong{background:#ffe0e0;border-color:#e0686a}
+.sc{font:400 96px/1 var(--serif);color:var(--amber)}
+.vr{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.vr:last-child{border:0}.vr[hidden]{display:none}
+.vr .vw{font:400 22px var(--serif);min-width:190px}.vr .vt{flex:1;min-width:0}.vr .ve{color:var(--mut);font-size:13px;flex:1.3}
+@media(max-width:900px){.sg{grid-template-columns:1fr 1fr}.tiles{grid-template-columns:1fr}.tile.lead{grid-column:auto;flex-wrap:wrap}.opts{grid-template-columns:1fr}.pg{grid-template-columns:1fr 1fr 1fr}.vr{flex-wrap:wrap}}
+/* ===== Quest board ===== */
+.qb{position:relative;margin-top:26px;border-radius:34px;padding:42px 40px 34px;color:#fff;overflow:hidden;border:1px solid rgba(255,255,255,.14);
+background:radial-gradient(circle at 12% 0%,rgba(255,150,200,.28),transparent 45%),radial-gradient(circle at 92% 100%,rgba(255,200,120,.2),transparent 42%),linear-gradient(155deg,#240f22 0%,#3d1637 52%,#6a2150 100%);
+box-shadow:0 40px 80px -36px rgba(110,30,80,.7),inset 0 1px 0 rgba(255,255,255,.18)}
+.qb::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px)}
+.qb>*{position:relative}
+.qh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:26px}
+.qk{font:600 11px var(--sans);letter-spacing:.32em;text-transform:uppercase;color:#ffc2dd;margin-bottom:10px}
+.qt{font:400 clamp(38px,5vw,64px)/1 var(--serif);letter-spacing:-.02em}.qt em{color:#ffb3d6}
+.qs{color:rgba(255,255,255,.66);margin-top:10px;max-width:460px}
+.wallet{display:flex;align-items:center;gap:16px;padding:14px 22px 14px 14px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px)}
+.coin{width:54px;height:54px;border-radius:50%;flex:none;display:grid;place-items:center;font:700 15px var(--sans);letter-spacing:.04em;color:#6b3a00;background:radial-gradient(circle at 32% 28%,#fff6c9,#ffd760 45%,#d99a1f 100%);box-shadow:inset 0 -3px 6px rgba(150,80,0,.35),0 6px 18px rgba(255,190,60,.4)}
+.coin.sm{width:22px;height:22px;font-size:8px}
+.wallet b{display:block;font:400 40px/1 var(--serif);letter-spacing:-.02em}.wallet span{font-size:12px;color:rgba(255,255,255,.62)}
+.qstats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.qstat{padding:8px 16px;border-radius:99px;font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.82)}
+.qstat b{color:#ffd760;font-weight:600}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;perspective:1400px}
+.qcard{position:relative;height:410px;--rx:0deg;--ry:0deg;--mx:50%;--my:50%;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .18s ease-out;transform-style:preserve-3d}
+.qcard.tilt{transition:transform .06s linear}
+.qflip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.3,1.2,.4,1)}
+.qcard.flip .qflip,.qcard.rev .qflip{transform:rotateY(180deg)}
+.qface{position:absolute;inset:0;border-radius:26px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.qback{cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;border:1px solid rgba(255,255,255,.26);
+background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.2),transparent 45%),repeating-conic-gradient(from 45deg at 50% 50%,rgba(255,255,255,.05) 0 25%,transparent 0 50%) 0 0/26px 26px,linear-gradient(160deg,#5b2150,#2d1228)}
+.qback::after{content:"";position:absolute;inset:12px;border-radius:18px;border:1px solid rgba(255,214,120,.45)}
+.qback .coin{width:92px;height:92px;font-size:26px}
+.qback .nm{font:italic 30px var(--serif);color:#ffe3f0}.qback .hint{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.qback:hover .coin{transform:scale(1.07)}.qback .coin{transition:.3s}
+.qfront{transform:rotateY(180deg);display:flex;flex-direction:column;padding:26px 24px 22px;color:var(--ink);background:linear-gradient(165deg,#fff 0%,#fff2f8 100%);border:1px solid rgba(255,255,255,.7)}
+.qfront::before{content:"";position:absolute;inset:0;border-radius:26px;padding:2px;background:var(--rc);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.qfront::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;opacity:.9;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.95),transparent 42%),linear-gradient(115deg,transparent 30%,rgba(255,120,200,.28) 45%,rgba(120,200,255,.3) 55%,transparent 70%)}
+.qcard.common{--rc:linear-gradient(135deg,#e7c3d6,#f6dce9,#d9a9c3);--ac:#b4527f}
+.qcard.rare{--rc:linear-gradient(135deg,#a98cff,#ff9ad5,#7fc4ff);--ac:#7b55d6}
+.qcard.epic{--rc:linear-gradient(135deg,#ffd760,#ff9ad5,#ffb347,#fff0a8);--ac:#c8780b}
+.qglyph{position:absolute;right:-6px;top:30px;font:italic 190px/1 var(--serif);color:var(--ac);opacity:.12;pointer-events:none;user-select:none}
+.qtop{display:flex;justify-content:space-between;align-items:center;font:600 10px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.qtop .cat{color:var(--mut)}.qtop .rar{color:var(--ac);padding:4px 10px;border:1px solid var(--ac);border-radius:99px}
+.qname{font:400 33px/1.08 var(--serif);margin:auto 0 8px;letter-spacing:-.01em;position:relative}
+.qdesc{font-size:13px;color:var(--mut);margin-bottom:18px;position:relative;min-height:38px}
+.qrew{display:flex;align-items:center;gap:10px;margin-bottom:14px;position:relative;font:400 38px/1 var(--serif);color:var(--ac)}
+.qrew small{font:600 12px var(--sans);letter-spacing:.16em;color:var(--mut)}
+.qbtn{position:relative;width:100%;padding:13px;border-radius:14px;border:0;font-weight:600;letter-spacing:.04em;color:#fff;background:linear-gradient(135deg,#d03d80,#a82a63);box-shadow:0 10px 22px -10px rgba(190,40,100,.75)}
+.qbtn:hover{filter:brightness(1.07)}
+.qstamp{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) rotate(-14deg) scale(.4);opacity:0;pointer-events:none;z-index:3;padding:10px 22px;border:4px double #2f9a62;border-radius:14px;color:#2f9a62;font:700 24px var(--sans);letter-spacing:.14em;background:rgba(255,255,255,.55);transition:.45s cubic-bezier(.3,1.6,.5,1)}
+.qcard.is-done .qstamp{opacity:1;transform:translate(-50%,-50%) rotate(-14deg) scale(1)}
+.qcard.is-done .qfront{background:linear-gradient(165deg,#f4fff8,#e3f6ea)}
+.qcard.is-done .qbtn{background:rgba(47,154,98,.14);color:#2f7d52;box-shadow:none;border:1px solid #86c3a0}
+.qcard.is-done .qname,.qcard.is-done .qdesc{opacity:.55}
+.bit{position:absolute;left:50%;top:60%;width:16px;height:16px;border-radius:50%;z-index:9;pointer-events:none;background:radial-gradient(circle at 30% 30%,#fff6c9,#ffd760 55%,#d99a1f);animation:bit .95s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes bit{to{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+.qwk{margin-top:30px;display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.qwk .lbl{font:600 11px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#ffc2dd;margin-right:12px;align-self:center}
+.wd{width:54px;text-align:center;font-size:11px;color:rgba(255,255,255,.6)}
+.wd i{display:block;height:6px;border-radius:9px;background:rgba(255,255,255,.12);margin:0 0 6px;position:relative;overflow:hidden}
+.wd i s{position:absolute;left:0;bottom:0;top:0;background:linear-gradient(90deg,#ffd760,#ff9ad5)}
+.wd b{display:block;color:#fff;font-weight:600;font-size:13px}.wd.now{color:#ffd760}
+.perfect{display:none;margin-bottom:20px;padding:14px 20px;border-radius:18px;text-align:center;font:italic 26px var(--serif);color:#3a1b00;background:linear-gradient(100deg,#ffd760,#fff2b0,#ffb3d6,#ffd760);background-size:250% 100%;animation:shine 4s linear infinite}
+.perfect.on{display:block}
+@keyframes shine{to{background-position:-250% 0}}
+.qq{margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);font:italic 24px/1.35 var(--serif);color:#ffe3f0}
+.qq span{display:block;margin-top:8px;font:500 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.quote em.by{display:block;margin-top:14px;font:600 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--amber);font-style:normal}
+.qmore{margin-top:16px;font-size:13px}
+@media(max-width:900px){.qb{padding:28px 18px 24px;border-radius:26px}.qgrid{grid-template-columns:1fr}.qcard{height:330px}.qname{font-size:28px}.wallet b{font-size:34px}}
+@media(prefers-reduced-motion:reduce){.qflip{transition:none}.perfect{animation:none}}
 </style>
 </head>
 <body>
@@ -128,14 +217,119 @@ const fmt=s=>new Date(s+'T12:00:00').toLocaleDateString('ru',{day:'numeric',mont
 const def=()=>({exam:'2027-11-01',mood:{},energy:{},focus:{},tasks:[],batches:[],
 habits:[{n:'Английский, 30 минут',a:'после завтрака',g:7,log:{}},{n:'Повторение в Quizlet',a:'утром с кофе',g:7,log:{}},{n:'Словацкий, 15 минут',a:'вечером с чаем',g:5,log:{}},{n:'SAT, один блок задач',a:'после обеда',g:5,log:{}},{n:'TOEFL, эссе или говорение',a:'днём',g:3,log:{}},{n:'Дизайн карточек, час',a:'вечером',g:4,log:{}},{n:'Чтение, 10 страниц',a:'перед сном',g:7,log:{}}],
 scores:[{ex:'SAT',date:'2026-10-15',v:850}],targets:{SAT:'',TOEFL:''},
-books:[{t:'Atomic Habits',a:'James Clear',p:0,tot:0},{t:'Обед, согревающий душу',a:'Ким Чжи Юн',p:0,tot:0}],world:[],design:[],board:[],satm:{},biz:{cases:[],niches:[],leads:[],income:[],plan:{},out:{},goal:'',price:'',cur:'₽',rr:15,pr:20}});
+books:[{t:'Atomic Habits',a:'James Clear',p:0,tot:0},{t:'Обед, согревающий душу',a:'Ким Чжи Юн',p:0,tot:0}],world:[],design:[],board:[],satm:{},sk:{st:{},my:[],log:{},best:{}},biz:{cases:[],niches:[],leads:[],income:[],plan:{},out:{},goal:'',price:'',cur:'₽',rr:15,pr:20}});
 let S;try{S=Object.assign(def(),JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){S=def()}
 if(!S.v2){if(S.habits.every(h=>!Object.keys(h.log).length))S.habits=def().habits;S.v2=1}S.habits.forEach(h=>{if(!h.g)h.g=7});
 const save=()=>{S.ts=Date.now();try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}push();render()};
 const STEPS=[{d:0,t:'повторить в Quizlet'},{d:7,t:'прочитать в тексте'},{d:14,t:'написать свои предложения'},{d:21,t:'снова прочитать в тексте'},{d:30,t:'предложения лучше прежних'}];
-const PAGES=[['home','Главная'],['words','Слова'],['exams','SAT и TOEFL'],['design','Дизайн карточек'],['books','Книги'],['world','Мир'],['habits','Привычки'],['cloud','Облако']];
+const PAGES=[['home','Главная'],['words','Слова'],['slovak','Словацкий'],['exams','SAT и TOEFL'],['design','Дизайн карточек'],['books','Книги'],['world','Мир'],['habits','Привычки'],['cloud','Облако']];
 const COUNTRIES=['Словакия','Исландия','Бутан','Португалия','Эфиопия','Чили','Монголия','Эстония','Мадагаскар','Новая Зеландия','Вьетнам','Марокко','Грузия','Перу','Норвегия','Австрия','Кения','Япония','Аргентина','Хорватия'];
-const QUOTES=['Маленький шаг сегодня весит больше большого плана.','Туман не мешает идти, он мешает торопиться.','Сделанное на 80% уже существует.','Каждый день голосует за того, кем ты станешь.','Тихая работа громче громких обещаний.'];
+const QUOTES=[
+['Образование — самое мощное оружие, которым можно изменить мир.','Нельсон Мандела'],
+['Я никогда не проигрываю. Я либо выигрываю, либо учусь.','Нельсон Мандела'],
+['Всё кажется невозможным, пока это не сделано.','Нельсон Мандела'],
+['Один ребёнок, один учитель, одна книга и одна ручка могут изменить мир.','Малала Юсуфзай'],
+['В жизни нет ничего, что следовало бы бояться. Есть только то, что нужно понять.','Мария Кюри'],
+['Нужно верить, что ты одарена чем-то, и это что-то необходимо достичь любой ценой.','Мария Кюри'],
+['Я промахивался более девяти тысяч раз за карьеру. Я проиграл почти триста игр. И именно поэтому я добился успеха.','Майкл Джордан'],
+['Гений — это один процент вдохновения и девяносто девять процентов пота.','Томас Эдисон'],
+['Я не терпел неудач. Я просто нашёл десять тысяч способов, которые не работают.','Томас Эдисон'],
+['Не то чтобы я такой умный. Просто я дольше остаюсь с задачей.','Альберт Эйнштейн'],
+['Мудрость — не результат обучения, а итог пожизненного стремления её обрести.','Альберт Эйнштейн'],
+['Тот, кто никогда не ошибался, никогда не пробовал ничего нового.','Альберт Эйнштейн'],
+['Мы — то, что мы делаем постоянно. Совершенство — не действие, а привычка.','Уилл Дюрант'],
+['Корень учения горек, но плод его сладок.','Аристотель'],
+['Живи так, будто завтра умрёшь. Учись так, будто будешь жить вечно.','Махатма Ганди'],
+['Если я видел дальше других, то потому, что стоял на плечах гигантов.','Исаак Ньютон'],
+['Знание — сила.','Фрэнсис Бэкон'],
+['Ancora imparo. Я всё ещё учусь.','Микеланджело, в 87 лет'],
+['Путь в тысячу ли начинается с первого шага.','Лао-цзы'],
+['Учиться и не размышлять — напрасно терять время. Размышлять и не учиться — губительно.','Конфуций'],
+['Неважно, как медленно ты идёшь, пока ты не останавливаешься.','Конфуций'],
+['Не бойся идти медленно. Бойся стоять на месте.','Китайская пословица'],
+['Лучшее время посадить дерево было двадцать лет назад. Следующее лучшее время — сегодня.','Китайская пословица'],
+['Единственный способ делать великие дела — любить то, что ты делаешь.','Стив Джобс'],
+['Будущее принадлежит тем, кто верит в красоту своей мечты.','Элеонора Рузвельт'],
+['Ты никогда не будешь слишком взрослой, чтобы поставить новую цель или мечтать о новой мечте.','К. С. Льюис'],
+['Делай то, чего боишься, и смерть страха неизбежна.','Ральф Уолдо Эмерсон'],
+['Все думают о том, как изменить мир, и никто не думает о том, как изменить себя.','Лев Толстой'],
+['Я не боюсь того, кто изучил десять тысяч ударов по одному разу. Я боюсь того, кто один удар отработал десять тысяч раз.','Брюс Ли'],
+['Дисциплина — это мост между целью и достижением.','Джим Рон'],
+['Успех — это сумма небольших усилий, повторяемых изо дня в день.','Роберт Колльер'],
+['Начни там, где стоишь. Используй то, что имеешь. Делай то, что можешь.','Артур Эш'],
+['Каждый эксперт когда-то был новичком.','Хелен Хейс'],
+['Чтение для ума — то же, что физические упражнения для тела.','Джозеф Аддисон'],
+['Читатель проживает тысячу жизней до того, как умрёт. Тот, кто не читает, проживает только одну.','Джордж Р. Р. Мартин'],
+['Образование — это то, что остаётся, когда забываешь всё, чему учили в школе.','Альберт Эйнштейн'],
+['Старайся стать не успешным человеком, а ценным.','Альберт Эйнштейн'],
+['Дорогу осилит идущий.','Пословица'],
+['Маленький шаг сегодня весит больше большого плана.','Anatata'],
+['Каждый день голосует за того, кем ты станешь.','Anatata']
+];
+const QUESTS=[
+{id:'sat5',g:'sat',cat:'SAT Math',t:'5 задач SAT Math',d:'Короткая разминка: пять задач, полная концентрация.',ax:30,gl:'π'},
+{id:'sat10',g:'sat',cat:'SAT Math',t:'10 задач SAT Math',d:'Серьёзный подход к математике. Без подглядывания в ответы.',ax:60,gl:'π'},
+{id:'sat25',g:'sat',cat:'SAT Math',t:'25 задач SAT Math',d:'Почти полный модуль экзамена. Это уже тренировка чемпионки.',ax:150,gl:'∑'},
+{id:'words',g:'words',cat:'SAT R&W',t:'Выучить 5 слов из SAT R&W',d:'Пять слов, которые завтра узнаешь в тексте экзамена.',ax:35,gl:'Aa'},
+{id:'color',g:'color',cat:'Отдых',t:'Порисовать раскраску',d:'Тихий час для головы. Отдых тоже считается работой.',ax:20,gl:'✦'},
+{id:'read30',g:'read',cat:'Чтение',t:'Прочитать 30 страниц',d:'Тридцать страниц вперёд, к следующей главе.',ax:45,gl:'¶'},
+{id:'read50',g:'read',cat:'Чтение',t:'Прочитать 50 страниц',d:'Целая глава за один вечер. Книга скоро закончится.',ax:80,gl:'¶'},
+{id:'gram',g:'gram',cat:'Английский',t:'Прорешать два грамматических юнита',d:'Два юнита без пропусков и с разбором ошибок.',ax:50,gl:'§'},
+{id:'essay',g:'essay',cat:'Английский',t:'Написать эссе',d:'Структура, аргументы, чистый финал. Самый тяжёлый квест.',ax:120,gl:'Es'},
+{id:'diaEN',g:'diaEN',cat:'Английский',t:'Страничка в дневнике на английском',d:'Целая страница своих мыслей на английском.',ax:40,gl:'En'},
+{id:'diaSK',g:'diaSK',cat:'Словацкий',t:'Страничка в дневнике на словацком',d:'Страница на словацком. Ошибки не страшны, страшно молчать.',ax:60,gl:'Sk'},
+{id:'dial',g:'dial',cat:'Словацкий',t:'Составить диалог на словацком',d:'Придумай разговор двух людей и озвучь его вслух.',ax:55,gl:'“”'},
+{id:'sent3',g:'sent3',cat:'Словацкий',t:'Составить 3 предложения на словацком',d:'Три живых предложения со свежими словами.',ax:25,gl:'Sk'}
+];
+const QMAP=Object.fromEntries(QUESTS.map(q=>[q.id,q]));
+const qRar=a=>a<=30?['common','Лёгкий']:a<=60?['rare','Средний']:['epic','Сложный'];
+function qRng(s){let h=1779033703^s.length;for(let i=0;i<s.length;i++){h=Math.imul(h^s.charCodeAt(i),3432918353);h=h<<13|h>>>19}let a=h>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function qPick(day){const r=qRng('anatata-'+day),p=QUESTS.slice();for(let i=p.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[p[i],p[j]]=[p[j],p[i]]}
+ const out=[],used=new Set();for(const q of p){if(used.has(q.g))continue;used.add(q.g);out.push(q.id);if(out.length===3)break}return out}
+const qSat=['sat'],qGrp=id=>QMAP[id].g;
+function qEnsure(t){S.q=S.q||{days:{}};S.q.days=S.q.days||{};if(!S.q.days[t])S.q.days[t]={ids:qPick(t),rev:[0,0,0],done:[0,0,0]};return S.q.days[t]}
+const qView=t=>(S.q&&S.q.days&&S.q.days[t])||{ids:qPick(t),rev:[0,0,0],done:[0,0,0]};
+const qEarned=d=>d.ids.reduce((s,id,i)=>s+(d.done[i]&&QMAP[id]?QMAP[id].ax:0),0);
+const qPoss=d=>d.ids.reduce((s,id)=>s+(QMAP[id]?QMAP[id].ax:0),0);
+const qPerf=x=>{const d=S.q&&S.q.days&&S.q.days[x];return !!d&&d.done.every(Boolean)};
+function qPStreak(x){let n=0;while(qPerf(x)){n++;x=addD(x,-1)}return n}
+function qBonus(x){if(!qPerf(x))return 0;return 25+Math.min(qPStreak(x)-1,5)*5}
+function qBalance(){const D=(S.q&&S.q.days)||{};return Object.keys(D).reduce((s,k)=>s+qEarned(D[k])+qBonus(k),0)}
+function qStreak(){let n=0,d=today();const has=x=>S.q&&S.q.days&&S.q.days[x]&&S.q.days[x].done.some(Boolean);if(!has(d))d=addD(d,-1);while(has(d)){n++;d=addD(d,-1)}return n}
+function qQuote(off){const n=new Date(),doy=Math.floor((n-new Date(n.getFullYear(),0,0))/864e5);return QUOTES[(doy+(window._qo||0)+off)%QUOTES.length]}
+function qNext(){window._qo=(window._qo||0)+1;render()}
+function qCard(id,i,d){const q=QMAP[id],[rc,rn]=qRar(q.ax),rev=d.rev[i],dn=d.done[i];
+ return `<div class="qcard ${rc} ${rev?'rev':''} ${dn?'is-done':''}" data-i="${i}">
+ <div class="qflip">
+  <div class="qface qback" onclick="qFlip(${i},this.closest('.qcard'))"><div class="coin">AX</div><div class="nm">Квест ${i+1}</div><div class="hint">нажми, чтобы открыть</div></div>
+  <div class="qface qfront"><div class="qglyph">${q.gl}</div>
+   <div class="qtop"><span class="cat">${q.cat}</span><span class="rar">${rn}</span></div>
+   <div class="qname">${esc(q.t)}</div><div class="qdesc">${esc(q.d)}</div>
+   <div class="qrew"><div class="coin sm">AX</div>+${q.ax}<small>AX</small></div>
+   <button class="qbtn" onclick="qDone(${i},this.closest('.qcard'))">${dn?'Выполнено · отменить':'Выполнено'}</button>
+   <div class="qstamp">ГОТОВО</div></div>
+ </div></div>`}
+function questBoard(){const t=today(),d=qView(t),bal=qBalance(),bon=qBonus(t),ern=qEarned(d)+bon,pos=qPoss(d)+25,all=d.done.every(Boolean),ps=all?qPStreak(t):0,qt=qQuote(7);
+ const wk=[6,5,4,3,2,1,0].map(k=>{const x=addD(t,-k),v=qView(x),e=S.q&&S.q.days&&S.q.days[x]?qEarned(v)+qBonus(x):0,pc=Math.min(100,Math.round(e/((qPoss(v)+25)||1)*100));
+  return `<div class="wd ${k?'':'now'}"><i><s style="width:${pc}%"></s></i><b>${e}</b>${new Date(x+'T12:00:00').toLocaleDateString('ru',{weekday:'short'})}</div>`}).join('');
+ return `<section class="qb">
+ <div class="qh"><div><div class="qk">Ежедневные квесты</div><div class="qt">Три квеста <em>дня</em></div>
+  <p class="qs">Каждое утро дневник выбирает три задания. Выполняй, зарабатывай AX и собирай идеальные дни.</p></div>
+  <div class="wallet"><div class="coin">AX</div><div><b>${bal}</b><span>AX на счёте</span></div></div></div>
+ <div class="qstats"><span class="qstat">Сегодня <b>${ern}</b> из <b>${pos}</b> AX</span><span class="qstat">Выполнено <b>${d.done.filter(Boolean).length}</b> из 3</span><span class="qstat">Серия <b>${qStreak()}</b> дн.</span></div>
+ <div class="perfect ${all?'on':''}">Идеальный день: бонус +${bon} AX${ps>1?' · идеальных дней подряд: '+ps:''}</div>
+ <p class="qs" style="margin:-8px 0 22px;font-size:13px">Все три квеста за день дают +25 AX. Каждый следующий идеальный день подряд добавляет ещё +5 (до +30 сверху).</p>
+ <div class="qgrid">${d.ids.map((id,i)=>qCard(id,i,d)).join('')}</div>
+ <div class="qwk"><span class="lbl">Неделя</span>${wk}</div>
+ <div class="qq">«${esc(qt[0])}»<span>${esc(qt[1])}</span></div>
+ </section>`}
+function qFlip(i,el){const d=qEnsure(today());if(d.rev[i])return;d.rev[i]=1;el.classList.add('flip');setTimeout(save,780)}
+function qDone(i,el){const d=qEnsure(today());if(d.done[i]){d.done[i]=0;save();return}d.done[i]=1;el.classList.add('is-done');
+ for(let k=0;k<16;k++){const b=document.createElement('span'),a=Math.PI*2*k/16+Math.random()*.4,r=90+Math.random()*90;b.className='bit';b.style.setProperty('--dx',Math.cos(a)*r+'px');b.style.setProperty('--dy',Math.sin(a)*r-40+'px');el.appendChild(b)}
+ setTimeout(save,900)}
+document.addEventListener('mousemove',e=>{const c=e.target.closest&&e.target.closest('.qcard');document.querySelectorAll('.qcard.tilt').forEach(x=>{if(x!==c){x.classList.remove('tilt');x.style.removeProperty('--rx');x.style.removeProperty('--ry')}});
+ if(!c)return;const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;c.classList.add('tilt');
+ c.style.setProperty('--ry',((px-.5)*14)+'deg');c.style.setProperty('--rx',((.5-py)*14)+'deg');c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%')});
 const get=id=>($(id)||{}).value||'';
 const dueList=()=>{const t=today(),r=[];S.batches.forEach((b,i)=>STEPS.forEach(s=>{const dt=addD(b.date,s.d);if(!b.done[s.d]&&dt<=t)r.push({i,s,dt,late:dt<t})}));return r};
 const streak=h=>{let n=0,d=today();if(!h.log[d])d=addD(d,-1);while(h.log[d]){n++;d=addD(d,-1)}return n};
@@ -160,9 +354,9 @@ function home(){
   <div class="row"><input id="nt" placeholder="Новая задача" onkeydown="if(event.key==='Enter')addTask()"><button class="pri" onclick="addTask()">Добавить</button></div></div>
  <div class="c s5"><h2>Повторить сегодня</h2>
   ${due.length?due.map(d=>`<div class="item"><span class="t">${esc(S.batches[d.i].name)} <span class="mut sm">${S.batches[d.i].lang}, ${d.s.t}</span></span><span class="chip ${d.late?'late':'due'}">${d.late?'с '+fmt(d.dt):'сегодня'}</span><button onclick="S.batches[${d.i}].done[${d.s.d}]=1;save()">Готово</button></div>`).join(''):'<div class="empty">Слова на сегодня повторены. Добавь новую пачку в разделе «Слова».</div>'}</div>
- <div class="c s7"><div class="quote">${QUOTES[new Date().getDate()%QUOTES.length]}</div></div>
+ <div class="c s7"><div class="quote">«${esc(qQuote(0)[0])}»<em class="by">${esc(qQuote(0)[1])}</em></div><button class="qmore" onclick="qNext()">Другая цитата</button></div>
  <div class="c s5"><h2>Привычки</h2>${S.habits.map((x,i)=>`<div class="item"><button class="dot ${x.log[t]?'on':''}" onclick="tog(${i},'${t}')" aria-label="отметить"></button><span class="t">${esc(x.n)}</span><span class="mut sm">${streak(x)} дн.</span></div>`).join('')}</div>
- </div>`}
+ </div>${questBoard()}`}
 function addTask(){const v=get('nt').trim();if(v){S.tasks.push({t:v,done:false});save()}}
 function tog(i,d){const l=S.habits[i].log;l[d]?delete l[d]:l[d]=1;save()}
 
@@ -325,10 +519,10 @@ function habits(){
 function addH(){const n=get('hn').trim();if(n){S.habits.push({n,a:get('ha'),g:+get('hg')||5,log:{}});save()}}
 
 function render(){
- const p=(location.hash||'#home').slice(1);const v={home,words,exams,design,books,world,habits,cloud}[p]?p:'home';
+ const p=(location.hash||'#home').slice(1);const v={home,words,exams,design,books,world,habits,cloud,slovak}[p]?p:'home';if(v!=='slovak'&&G&&G.ph!=='done'){clearInterval(G.iv);G=null}
  $('nav').innerHTML=PAGES.map(([k,n])=>`<a href="#${k}" class="${k===v?'on':''}">${n}</a>`).join('');
  const a=document.activeElement&&document.activeElement.id;
- $('m').innerHTML=({home,words,exams,design,books,world,habits,cloud})[v]();
+ $('m').innerHTML=({home,words,exams,design,books,world,habits,cloud,slovak})[v]();
  if(a&&$(a)&&$(a).tagName==='INPUT'&&$(a).type==='text')$(a).focus();
 }
 function exp(){const b=new Blob([JSON.stringify(S)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='anatata-diary-'+today()+'.json';a.click()}
@@ -370,6 +564,205 @@ function cloud(){return `<h1>Облако</h1><p class="sub">Необязате�
 let ip;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e;$('inst').hidden=false});
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 if(localStorage.getItem(CFG))fbInit().catch(()=>{});
+const SKW=`rodina|семья|Moja rodina býva v Trnave.
+rodičia|родители|Moji rodičia prídu v sobotu.
+matka|мать|Jeho matka je učiteľka.
+otec|отец|Môj otec rád varí.
+ocko|папа, папочка|Ocko mi číta rozprávku.
+syn|сын|Náš syn má sedem rokov.
+dcéra|дочь|Ich dcéra študuje v Bratislave.
+dieťa|ребёнок|Každé dieťa potrebuje pozornosť.
+deti|дети|Deti sa hrajú na dvore.
+brat|брат|Môj brat býva neďaleko.
+sestra|сестра|Moja sestra má dnes narodeniny.
+súrodenci|братья и сёстры|Súrodenci si navzájom pomáhajú.
+stará mama|бабушка|Stará mama pečie výborný koláč.
+starý otec|дедушка|Starý otec pracuje v záhrade.
+babka|бабушка (разговорное)|Babka nás čaká na obed.
+dedko|дедушка (ласкательно)|Dedko mi ukázal staré fotografie.
+vnuk|внук|Jej vnuk chodí do školy.
+vnučka|внучка|Naša vnučka sa učí plávať.
+manžel|муж, супруг|Môj manžel dnes pracuje z domu.
+manželka|жена, супруга|Jeho manželka hovorí po slovensky.
+príbuzný|родственник|Na svadbu príde aj náš príbuzný z Košíc.
+teta|тётя|Teta Anna býva v Nitre.
+strýko|дядя|Môj strýko je otcov brat.
+bratranec|двоюродный брат|Môj bratranec hrá na gitare.
+sesternica|двоюродная сестра|So sesternicou chodíme na turistiku.
+synovec|племянник|Môj synovec je syn mojej sestry.
+neter|племянница|Moja neter má päť rokov.
+svokra|свекровь; тёща|Moja svokra je mama môjho manžela.
+zať|зять|Náš zať je manžel našej dcéry.
+nevlastný otec|отчим|Môj nevlastný otec ma učil bicyklovať.
+nevlastná sestra|сводная сестра
+partner|партнёр в отношениях|Môj partner pochádza zo Slovenska.
+vzťah|отношения; связь|Dobrý vzťah potrebuje dôveru.
+láska|любовь|Láska nie je len o slovách.
+zamilovaný|влюблённый|Je zamilovaný do svojej spolužiačky.
+rande|свидание|Večer máme prvé rande.
+svadba|свадьба|Svadba bude v júni.
+manželstvo|брак, супружество|Sú v manželstve už desať rokov.
+ženatý|женатый|Môj brat je ženatý.
+vydatá|замужняя|Moja sestra je vydatá.
+rozvod|развод|Po rozvode zostali v kontakte.
+rozchod|расставание|Rozchod bol pre oboch ťažký.
+bábätko|малыш, младенец|Bábätko práve zaspalo.
+tehotná|беременная|Moja sestra je tehotná.
+kočík|детская коляска|Kočík necháme pri dverách.
+cumlík|соска, пустышка|Bábätko hľadá svoj cumlík.
+materská škola|детский сад
+priateľ|друг; парень в отношениях|Peter je môj najlepší priateľ.
+priateľka|подруга; девушка в отношениях|Toto je moja priateľka, sme spolu dva roky.
+kamarát|друг, приятель|Idem na kávu s kamarátom.
+priateľstvo|дружба|Naše priateľstvo trvá od detstva.
+sused|сосед|Náš sused nám pomohol s nábytkom.
+spolužiak|одноклассник; однокурсник|Môj spolužiak býva na internáte.
+kolega|коллега (мужчина)|Kolega ma pozval na obed.
+dôvera|доверие|Dôvera sa buduje postupne.
+vernosť|верность|Vo vzťahu je pre nás dôležitá vernosť.
+úprimnosť|искренность|Vážim si tvoju úprimnosť.
+počúvať|слушать
+povedať|сказать|Chcem ti niečo povedať.
+vysvetliť|объяснить|Môžeš mi to vysvetliť?
+rozumieť|понимать|Rozumiem tomu, čo hovoríš.
+zavolať|позвонить; позвать|Zavolám ti po práci.
+stretnúť sa|встретиться|Stretneme sa pred školou.
+pozvať|пригласить|Chcem vás pozvať na večeru.
+zoznámiť sa|познакомиться|Zoznámili sme sa cez spoločných priateľov.
+sľúbiť|пообещать|Sľúbil som, že prídem načas.
+pomoc|помощь|Ďakujem ti za pomoc.
+podpora|поддержка
+pomôcť|помочь
+podporiť|поддержать
+kompromis|компромисс|Skúsme nájsť kompromis.
+hranice|границы (в отношениях)|Potrebujeme si nastaviť jasné hranice.
+dôvod|причина, основание|Chcem pochopiť dôvod tvojej reakcie.
+návšteva|визит; гости|Na návštevu prídu naši priatelia.
+hosť|гость|Každý hosť dostane miesto pri stole.
+oslava|празднование, вечеринка|Oslava sa začne o šiestej.
+narodeniny|день рождения|Kedy máš narodeniny?
+darček|подарок|Vyberáme darček pre dedka.
+blahoželať|поздравлять|Chcem ti blahoželať k narodeninám.
+rozlúčiť sa|попрощаться|Pred odchodom sa chcem rozlúčiť.
+Ľúbim ťa.|Я тебя люблю.|Ľúbim ťa a chcem byť s tebou.
+Mám ťa rada.|Ты мне дорога; я тебя люблю (говорит женщина).
+Chýbaš mi.|Я по тебе скучаю.|Chýbaš mi. Kedy sa zasa uvidíme?
+Môžem ti pomôcť?|Могу я тебе помочь?
+Koľko máš detí?|Сколько у тебя детей?|Koľko máš detí? Mám dve dcéry.
+Máš súrodencov?|У тебя есть братья или сёстры?|Máš súrodencov? Áno, mám sestru.
+Žijeme spolu.|Мы живём вместе.|Žijeme spolu už tri roky.
+Som rozvedená.|Я разведена (говорит женщина).
+Potrebujem chvíľu pre seba.|Мне нужно немного времени для себя.`.split('\n').map(l=>{const[w,r,e]=l.split('|');return{w,r,e:e||''}});
+const SKA=()=>SKW.concat(S.sk.my||[]);
+const nd=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[.?!,]/g,'').trim();
+const shf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const stw=w=>S.sk.st[w]||(S.sk.st[w]={ok:0,bad:0});
+const isWeak=w=>{const x=S.sk.st[w.w];return !!x&&x.bad>x.ok};
+const sayT=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang='sk-SK';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+const say=i=>{const w=SKA()[i];if(w)sayT(w.w)};
+const TT={fast:6,rev:8,gap:10,type:18};
+const MODES=[['mix','Включи мозг','12 вопросов вперемешку: выбор, фразы и письмо'],['fast','Молния','Слово и перевод, на ответ 6 секунд'],['rev','Наоборот','Перевод, а слово по-словацки'],['gap','Вставь слово','Подставь слово в предложение'],['type','Напиши','Набери слово по-словацки'],['pairs','Пары','Найди пары слово и перевод на скорость'],['weak','Слабые слова','Только то, где ошибалась']];
+let G=null,vall=false;
+function pickW(pool,used){const w=pool.map(x=>{const s=S.sk.st[x.w];return(!s||s.bad>s.ok?3:1)*(used.includes(x)?.1:1)});let t=w.reduce((a,b)=>a+b,0)*Math.random();for(let i=0;i<pool.length;i++){t-=w[i];if(t<=0)return pool[i]}return pool[0]}
+function mkQ(type,pool,used){
+ if(type==='gap')pool=pool.filter(w=>w.e&&w.e.toLowerCase().includes(w.w.toLowerCase()));
+ if(!pool.length)return null;
+ const w=pickW(pool,used),ds=shf(SKA().filter(x=>x.w!==w.w&&x.r!==w.r)).slice(0,3);
+ return{type,w,opts:shf([w,...ds]),t:TT[type]}}
+function gStart(mode){
+ const A=SKA(),pool=mode==='weak'?A.filter(isWeak):A;
+ if(mode==='weak'&&pool.length<4){alert('Слабых слов пока мало. Сыграй пару раундов, и они появятся.');return}
+ if(G)clearInterval(G.iv);
+ if(mode==='pairs')return pStart(pool);
+ const types=mode==='mix'||mode==='weak'?['fast','rev','gap','fast','type','rev','gap','fast','rev','type','gap','fast']:Array(12).fill(mode);
+ G={id:Date.now(),ph:'q',mode,pool,types,i:0,sc:0,combo:0,best:0,ok:0,bad:0,miss:[],used:[],ts:[],ans:null};
+ gNext()}
+function gNext(){
+ if(!G||G.ph!=='q')return;
+ if(G.i>=G.types.length)return gEnd();
+ const q=mkQ(G.types[G.i],G.pool,G.used)||mkQ('fast',G.pool,G.used);
+ G.q=q;G.used.push(q.w);G.ans=null;G.left=100;G.t0=Date.now();G.i++;
+ gUp();clearInterval(G.iv);G.iv=setInterval(tick,50);
+ if(q.type==='type')setTimeout(()=>{const e=$('ti');if(e)e.focus()},40)}
+function tick(){
+ if(!G||G.ph!=='q'||!$('gbox')){if(G)clearInterval(G.iv);return}
+ if(G.ans)return;
+ const left=Math.max(0,G.q.t-(Date.now()-G.t0)/1000);G.left=left/G.q.t*100;
+ const b=$('tb');if(b)b.style.width=G.left+'%';
+ if(left<=0)gAns(null)}
+function gPick(i){if(G&&G.q)gAns(G.q.opts[i])}
+function gAns(v){
+ if(!G||G.ph!=='q'||G.ans)return;
+ const q=G.q,el=(Date.now()-G.t0)/1000,id=G.id;let ok=false;
+ if(v!==null)ok=q.type==='type'?nd(v)===nd(q.w.w):v===q.w;
+ G.ans={v,ok};clearInterval(G.iv);
+ const st=stw(q.w.w);
+ if(ok){st.ok++;G.ok++;G.combo++;G.best=Math.max(G.best,G.combo);G.sc+=Math.round((10+Math.max(0,q.t-el)*2)*Math.min(4,1+Math.floor(G.combo/3)));G.ts.push(el)}
+ else{st.bad++;G.bad++;G.combo=0;G.miss.push(q.w)}
+ if(S.sk.snd)sayT(q.w.w);
+ gUp();setTimeout(()=>{if(G&&G.id===id)gNext()},ok?900:1900)}
+function gEnd(){
+ clearInterval(G.iv);G.ph='done';const d=today();S.sk.log[d]=(S.sk.log[d]||0)+1;
+ if(G.sc>(S.sk.best[G.mode]||0)){S.sk.best[G.mode]=G.sc;G.rec=1}
+ save()}
+function gQuit(){if(G)clearInterval(G.iv);G=null;render()}
+function ins(c){const e=$('ti');if(e){e.value+=c;e.focus()}}
+function pStart(pool){
+ const ws=shf(pool).slice(0,6);
+ G={id:Date.now(),ph:'p',mode:'pairs',cards:shf(ws.flatMap(w=>[{k:w.w,t:w.w,s:1},{k:w.w,t:w.r,s:0}])),sel:null,done:[],t0:Date.now(),bad:0};
+ G.iv=setInterval(()=>{if(!G||G.ph!=='p'||!$('gbox')){if(G)clearInterval(G.iv);return}const e=$('pt');if(e)e.textContent=((Date.now()-G.t0)/1000).toFixed(1)},100);
+ gUp()}
+function pTap(i){
+ if(!G||G.ph!=='p'||G.lock||G.done.includes(i)||G.sel===i)return;
+ if(G.sel===null){G.sel=i;return gUp()}
+ const a=G.cards[G.sel],b=G.cards[i];
+ if(a.k===b.k&&a.s!==b.s){
+  G.done.push(G.sel,i);stw(a.k).ok++;G.sel=null;
+  if(G.done.length===G.cards.length){clearInterval(G.iv);G.time=(Date.now()-G.t0)/1000;G.ph='done';const d=today();S.sk.log[d]=(S.sk.log[d]||0)+1;
+   if(!S.sk.best.pairs||G.time<S.sk.best.pairs){S.sk.best.pairs=G.time;G.rec=1}return save()}
+  gUp()}
+ else{G.bad++;stw(a.k).bad++;stw(b.k).bad++;G.wrong=[G.sel,i];G.lock=1;G.sel=null;gUp();const id=G.id;setTimeout(()=>{if(G&&G.id===id){G.wrong=null;G.lock=0;gUp()}},650)}}
+function gUp(){const b=$('gbox');if(b)b.innerHTML=gHTML();const t=$('gtiles');if(t)t.hidden=!!G&&G.ph!=='done'}
+function gHTML(){
+ if(!G)return '';
+ if(G.ph==='done')return G.mode==='pairs'?pDone():gDone();
+ if(G.ph==='p')return `<div class="c g"><div class="gh"><span>Найди пары</span><span>ошибок ${G.bad}</span><span id="pt">0.0</span><button class="x" onclick="gQuit()">Выйти</button></div><div class="pg" style="margin-top:22px">${G.cards.map((c,i)=>`<button class="pc${G.done.includes(i)?' done':''}${G.sel===i?' sel':''}${G.wrong&&G.wrong.includes(i)?' wrong':''}" onclick="pTap(${i})">${esc(c.t)}</button>`).join('')}</div></div>`;
+ const q=G.q,a=G.ans,w=q.w,m=Math.min(4,1+Math.floor(G.combo/3));let lab,hint;
+ if(q.type==='fast'){hint='Что это значит?';lab=esc(w.w)}
+ else if(q.type==='gap'){hint='Вставь пропущенное слово. Подсказка: '+esc(w.r);const i=w.e.toLowerCase().indexOf(w.w.toLowerCase());lab=esc(w.e.slice(0,i))+'<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>'+esc(w.e.slice(i+w.w.length))}
+ else{hint=q.type==='rev'?'Как это по-словацки?':'Напиши по-словацки';lab=esc(w.r)}
+ const body=q.type==='type'?`<input id="ti" class="ti" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="слово" ${a?'disabled':''} value="${a?esc(a.v||''):''}" onkeydown="if(event.key==='Enter')gAns(this.value)"><div class="lt">${'áäčďéíĺľňóôŕšťúýž'.split('').map(c=>`<button onclick="ins('${c}')">${c}</button>`).join('')}</div><div class="row" style="justify-content:center"><button class="pri" onclick="gAns($('ti').value)">Проверить</button></div>`
+  :`<div class="opts">${q.opts.map((o,i)=>`<button class="gopt${a?' lock':''}${a&&o===w?' ok':''}${a&&a.v===o&&o!==w?' bad':''}" onclick="gPick(${i})"><kbd>${i+1}</kbd>${esc(q.type==='fast'?o.r:o.w)}</button>`).join('')}</div>`;
+ const fb=a?`<div class="fb ${a.ok?'ok':'bad'}"><b>${esc(w.w)}</b>: ${esc(w.r)}${w.e?`<div class="mut sm">${esc(w.e)}</div>`:''}${a.v===null?'<div class="sm">Время вышло</div>':''}</div>`:'';
+ return `<div class="c g"><div class="gh"><span>${G.i} из ${G.types.length}</span><span>серия ${G.combo}${m>1?' ×'+m:''}</span><span>${G.sc}</span><button class="x" onclick="gQuit()">Выйти</button></div><div class="tbw"><i id="tb" style="width:${a?G.left||0:100}%"></i></div><div class="gq"><div class="hl">${hint}</div><div class="gw${q.type==='gap'?' sen':''}">${lab}</div></div>${body}${fb}</div>`}
+function gDone(){
+ const n=G.ok+G.bad,pct=n?Math.round(G.ok/n*100):0,avg=G.ts.length?(G.ts.reduce((a,b)=>a+b,0)/G.ts.length).toFixed(1):'–',ms=[...new Set(G.miss)],A=SKA();
+ return `<div class="c g" style="margin-bottom:18px"><div class="gh"><span>Раунд окончен</span><span></span><button class="x" onclick="gQuit()">Закрыть</button></div>
+ <div class="res" style="align-items:flex-end"><div><div class="sc">${G.sc}</div>очков${G.rec?' · <b style="display:inline;font-size:inherit">новый рекорд</b>':''}</div><div><b>${pct}%</b>точность</div><div><b>${G.best}</b>лучшая серия</div><div><b>${avg}</b>секунд в среднем</div></div>
+ ${ms.length?`<h2 style="margin-top:24px">Повтори эти слова</h2>${ms.map(w=>`<div class="vr"><div class="vw">${esc(w.w)}</div><div class="vt">${esc(w.r)}</div><button onclick="say(${A.indexOf(w)})">Звук</button></div>`).join('')}`:'<p class="mut" style="margin-top:18px">Без ошибок. Мозг разогрет.</p>'}
+ <div class="row"><button class="pri" onclick="gStart('${G.mode}')">Ещё раз</button><button onclick="gQuit()">К выбору</button></div></div>`}
+function pDone(){return `<div class="c g" style="margin-bottom:18px"><div class="gh"><span>Все пары найдены</span><span></span><button class="x" onclick="gQuit()">Закрыть</button></div><div class="res"><div><div class="sc">${G.time.toFixed(1)}</div>секунд${G.rec?' · <b style="display:inline;font-size:inherit">новый рекорд</b>':''}</div><div><b>${G.bad}</b>ошибок</div></div><div class="row"><button class="pri" onclick="gStart('pairs')">Ещё раз</button><button onclick="gQuit()">К выбору</button></div></div>`}
+function skStreak(){let n=0,d=today();if(!S.sk.log[d])d=addD(d,-1);while(S.sk.log[d]){n++;d=addD(d,-1)}return n}
+function vf(q){const k=nd(q||'');document.querySelectorAll('.vr[data-s]').forEach(r=>{r.hidden=k?!r.dataset.s.includes(k):(+r.dataset.n>=24&&!vall)})}
+function addSk(){const w=get('sw').trim(),r=get('sr').trim();if(w&&r){S.sk.my.push({w,r,e:get('se').trim()});save()}}
+function bulkSk(){const n=get('sb').split('\n').map(l=>l.split(/\s[-–—]\s|\t/)).filter(a=>a.length>=2&&a[0].trim()&&a[1].trim()).map(a=>({w:a[0].trim(),r:a[1].trim(),e:(a[2]||'').trim()}));if(n.length){S.sk.my.push(...n);save()}}
+function delSk(i){S.sk.my.splice(i,1);save()}
+function slovak(){
+ const A=SKA(),st=S.sk.st,run=G&&(G.ph==='q'||G.ph==='p');
+ const learned=A.filter(w=>st[w.w]&&st[w.w].ok>=3&&st[w.w].ok>st[w.w].bad).length,weak=A.filter(isWeak).length;
+ return `<h1>Словацкий</h1><p class="sub">Разминка для мозга перед работой: три минуты, и слова остаются в голове</p>
+ <div class="sg"><div class="c"><b>${S.sk.log[today()]||0}</b><span>раундов сегодня</span></div><div class="c"><b>${skStreak()}</b><span>дней подряд</span></div><div class="c"><b>${learned}<small style="font-size:20px;color:var(--mut)"> / ${A.length}</small></b><span>слов выучено</span></div><div class="c"><b>${weak}</b><span>слабых слов</span></div></div>
+ <div id="gbox">${gHTML()}</div>
+ <div id="gtiles" ${run?'hidden':''}>
+  <div class="tiles">${MODES.map(([k,n,d])=>{const b=S.sk.best[k],rec=b?(k==='pairs'?'рекорд '+(+b).toFixed(1)+' с':'рекорд '+b):'';
+   return k==='mix'?`<button class="tile lead" onclick="gStart('mix')"><div><h3>${n}</h3><p>${d}</p><p>${rec}</p></div><span class="go">Старт</span></button>`:`<button class="tile" onclick="gStart('${k}')"><h3>${n}</h3><p class="mut sm">${d}</p><p class="sm" style="color:var(--amber)">${rec}</p></button>`}).join('')}</div>
+  <div class="row" style="margin:14px 0 0"><label class="dl"><input type="checkbox" ${S.sk.snd?'checked':''} onchange="S.sk.snd=this.checked;save()"><span>Озвучивать ответы</span></label><span class="mut sm">Клавиши 1, 2, 3, 4 выбирают ответ</span></div></div>
+ <div class="c" style="margin-top:20px"><div class="mh"><h2>Словарь</h2><span class="mut sm">${A.length} слов и фраз</span></div>
+  <div class="row" style="margin:0 0 8px"><input placeholder="Поиск по слову или переводу" oninput="vf(this.value)"><button onclick="vall=!vall;render()">${vall?'Свернуть':'Показать все'}</button></div>
+  ${A.map((w,i)=>`<div class="vr" data-s="${esc(nd(w.w+' '+w.r))}" data-n="${i}" ${i>=24&&!vall?'hidden':''}><div class="vw">${esc(w.w)}${isWeak(w)?' <span class="chip late">слабое</span>':''}</div><div class="vt">${esc(w.r)}</div><div class="ve">${esc(w.e)}</div><button onclick="say(${i})">Звук</button>${i>=SKW.length?`<button class="x" onclick="delSk(${i-SKW.length})">×</button>`:''}</div>`).join('')}</div>
+ <div class="grid" style="margin-top:18px"><div class="c s6"><h2>Добавить слово</h2><div class="row"><input id="sw" placeholder="Слово по-словацки"><input id="sr" placeholder="Перевод"></div><div class="row"><input id="se" placeholder="Пример предложения (необязательно)"><button class="pri" onclick="addSk()">Добавить</button></div></div>
+ <div class="c s6"><h2>Добавить списком</h2><textarea id="sb" rows="4" placeholder="slovo - перевод&#10;slovo - перевод - пример" style="width:100%;background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:12px;padding:10px;color:inherit;font:14px var(--sans)"></textarea><div class="row"><button class="pri" onclick="bulkSk()">Добавить</button><span class="mut sm">Одно слово на строку, через « - »</span></div></div></div>`}
+addEventListener('keydown',e=>{if(!G||G.ph!=='q'||!$('gbox')||G.ans||G.q.type==='type')return;const n=+e.key;if(n>=1&&n<=4)gPick(n-1)});
 window.addEventListener('hashchange',render);render();
 </script>
 </body>
