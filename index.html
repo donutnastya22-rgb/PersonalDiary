@@ -190,6 +190,18 @@ background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.2),tr
 .qmore{margin-top:16px;font-size:13px}
 @media(max-width:900px){.qb{padding:28px 18px 24px;border-radius:26px}.qgrid{grid-template-columns:1fr}.qcard{height:330px}.qname{font-size:28px}.wallet b{font-size:34px}}
 @media(prefers-reduced-motion:reduce){.qflip{transition:none}.perfect{animation:none}}
+/* ===== English page ===== */
+.eh{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;margin-bottom:22px;padding:42px 46px;border-radius:32px;color:#fff;background:radial-gradient(circle at 88% 8%,rgba(255,226,150,.5),transparent 38%),radial-gradient(circle at 5% 100%,rgba(255,160,210,.35),transparent 45%),linear-gradient(135deg,#5e2a8c 0%,#c63a75 58%,#ff8fb8 100%);box-shadow:0 36px 70px -34px rgba(150,40,110,.8),inset 0 1px 0 rgba(255,255,255,.3)}
+.eh::after{content:"Aa";position:absolute;right:150px;bottom:-60px;font:italic 260px/1 var(--serif);opacity:.1;pointer-events:none}
+.eh>*{position:relative;z-index:1}.eh h1{color:#fff;margin:6px 0 10px}.eh h1 em{color:#ffe3a0}.eh .qk{margin:0}
+.ec{padding:6px 14px;border-radius:99px;font-size:13px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3)}
+.er{width:132px;height:132px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(#ffe3a0 var(--p),rgba(255,255,255,.22) 0);box-shadow:0 0 40px rgba(255,226,150,.35)}
+.er>div{width:104px;height:104px;border-radius:50%;display:grid;place-content:center;text-align:center;background:rgba(70,20,70,.82)}
+.er b{font:400 38px/1 var(--serif)}.er span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.gopt.sm2{font-size:15px;line-height:1.35}
+.wod{background:linear-gradient(160deg,#fff,#fff0f7)}.wdw{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:400 clamp(40px,5vw,62px)/1 var(--serif);margin-top:6px}.wdw button{margin-left:auto;font:14px var(--sans)}
+.md{display:inline-flex;gap:3px;margin-left:8px;vertical-align:middle}.md i{width:8px;height:8px;border-radius:50%;background:var(--line)}.md i.on{background:var(--amber)}
+@media(max-width:900px){.eh{padding:28px 22px}.er{width:100px;height:100px}.er>div{width:78px;height:78px}.er b{font-size:28px}.eh::after{display:none}}
 </style>
 </head>
 <body>
@@ -217,12 +229,12 @@ const fmt=s=>new Date(s+'T12:00:00').toLocaleDateString('ru',{day:'numeric',mont
 const def=()=>({exam:'2027-11-01',mood:{},energy:{},focus:{},tasks:[],batches:[],
 habits:[{n:'Английский, 30 минут',a:'после завтрака',g:7,log:{}},{n:'Повторение в Quizlet',a:'утром с кофе',g:7,log:{}},{n:'Словацкий, 15 минут',a:'вечером с чаем',g:5,log:{}},{n:'SAT, один блок задач',a:'после обеда',g:5,log:{}},{n:'TOEFL, эссе или говорение',a:'днём',g:3,log:{}},{n:'Дизайн карточек, час',a:'вечером',g:4,log:{}},{n:'Чтение, 10 страниц',a:'перед сном',g:7,log:{}}],
 scores:[{ex:'SAT',date:'2026-10-15',v:850}],targets:{SAT:'',TOEFL:''},
-books:[{t:'Atomic Habits',a:'James Clear',p:0,tot:0},{t:'Обед, согревающий душу',a:'Ким Чжи Юн',p:0,tot:0}],world:[],design:[],board:[],satm:{},sk:{st:{},my:[],log:{},best:{}},biz:{cases:[],niches:[],leads:[],income:[],plan:{},out:{},goal:'',price:'',cur:'₽',rr:15,pr:20}});
+books:[{t:'Atomic Habits',a:'James Clear',p:0,tot:0},{t:'Обед, согревающий душу',a:'Ким Чжи Юн',p:0,tot:0}],world:[],design:[],board:[],satm:{},sk:{st:{},my:[],log:{},best:{}},en:{st:{},my:[],log:{},best:{}},biz:{cases:[],niches:[],leads:[],income:[],plan:{},out:{},goal:'',price:'',cur:'₽',rr:15,pr:20}});
 let S;try{S=Object.assign(def(),JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){S=def()}
 if(!S.v2){if(S.habits.every(h=>!Object.keys(h.log).length))S.habits=def().habits;S.v2=1}S.habits.forEach(h=>{if(!h.g)h.g=7});
 const save=()=>{S.ts=Date.now();try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}push();render()};
 const STEPS=[{d:0,t:'повторить в Quizlet'},{d:7,t:'прочитать в тексте'},{d:14,t:'написать свои предложения'},{d:21,t:'снова прочитать в тексте'},{d:30,t:'предложения лучше прежних'}];
-const PAGES=[['home','Главная'],['words','Слова'],['slovak','Словацкий'],['exams','SAT и TOEFL'],['design','Дизайн карточек'],['books','Книги'],['world','Мир'],['habits','Привычки'],['cloud','Облако']];
+const PAGES=[['home','Главная'],['words','Слова'],['slovak','Словацкий'],['english','Английский'],['exams','SAT и TOEFL'],['design','Дизайн карточек'],['books','Книги'],['world','Мир'],['habits','Привычки'],['cloud','Облако']];
 const COUNTRIES=['Словакия','Исландия','Бутан','Португалия','Эфиопия','Чили','Монголия','Эстония','Мадагаскар','Новая Зеландия','Вьетнам','Марокко','Грузия','Перу','Норвегия','Австрия','Кения','Япония','Аргентина','Хорватия'];
 const QUOTES=[
 ['Образование — самое мощное оружие, которым можно изменить мир.','Нельсон Мандела'],
@@ -519,10 +531,10 @@ function habits(){
 function addH(){const n=get('hn').trim();if(n){S.habits.push({n,a:get('ha'),g:+get('hg')||5,log:{}});save()}}
 
 function render(){
- const p=(location.hash||'#home').slice(1);const v={home,words,exams,design,books,world,habits,cloud,slovak}[p]?p:'home';if(v!=='slovak'&&G&&G.ph!=='done'){clearInterval(G.iv);G=null}
+ const p=(location.hash||'#home').slice(1);const v={home,words,exams,design,books,world,habits,cloud,slovak,english}[p]?p:'home';if(v!=='slovak'&&G&&G.ph!=='done'){clearInterval(G.iv);G=null}if(v!=='english'&&E&&E.ph!=='done'){clearInterval(E.iv);E=null}
  $('nav').innerHTML=PAGES.map(([k,n])=>`<a href="#${k}" class="${k===v?'on':''}">${n}</a>`).join('');
  const a=document.activeElement&&document.activeElement.id;
- $('m').innerHTML=({home,words,exams,design,books,world,habits,cloud,slovak})[v]();
+ $('m').innerHTML=({home,words,exams,design,books,world,habits,cloud,slovak,english})[v]();
  if(a&&$(a)&&$(a).tagName==='INPUT'&&$(a).type==='text')$(a).focus();
 }
 function exp(){const b=new Blob([JSON.stringify(S)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='anatata-diary-'+today()+'.json';a.click()}
@@ -762,6 +774,204 @@ function slovak(){
   ${A.map((w,i)=>`<div class="vr" data-s="${esc(nd(w.w+' '+w.r))}" data-n="${i}" ${i>=24&&!vall?'hidden':''}><div class="vw">${esc(w.w)}${isWeak(w)?' <span class="chip late">слабое</span>':''}</div><div class="vt">${esc(w.r)}</div><div class="ve">${esc(w.e)}</div><button onclick="say(${i})">Звук</button>${i>=SKW.length?`<button class="x" onclick="delSk(${i-SKW.length})">×</button>`:''}</div>`).join('')}</div>
  <div class="grid" style="margin-top:18px"><div class="c s6"><h2>Добавить слово</h2><div class="row"><input id="sw" placeholder="Слово по-словацки"><input id="sr" placeholder="Перевод"></div><div class="row"><input id="se" placeholder="Пример предложения (необязательно)"><button class="pri" onclick="addSk()">Добавить</button></div></div>
  <div class="c s6"><h2>Добавить списком</h2><textarea id="sb" rows="4" placeholder="slovo - перевод&#10;slovo - перевод - пример" style="width:100%;background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:12px;padding:10px;color:inherit;font:14px var(--sans)"></textarea><div class="row"><button class="pri" onclick="bulkSk()">Добавить</button><span class="mut sm">Одно слово на строку, через « - »</span></div></div></div>`}
+/* ===== English warm-up ===== */
+const ENW=`meticulously|adv|in a way that shows great attention to detail|She *meticulously* checked every line of the contract.|carefully, painstakingly, thoroughly|carelessly, sloppily
+array|n|an impressive display or wide range of things|The shop offers an impressive *array* of teas from around the world.|range, selection, variety|
+sporadic|adj|happening rarely or in scattered, irregular instances|After the storm there were only *sporadic* power cuts.|occasional, irregular, intermittent|constant, regular
+upheaval|n|a strong, sudden disturbance in politics, society or life|The country went through a period of political *upheaval*.|disruption, turmoil|calm, stability
+miscellaneous|adj|consisting of various types or from different sources|The drawer was full of *miscellaneous* items: keys, tape and old batteries.|assorted, varied, mixed|uniform, identical
+arguably|adv|used to state an opinion that you believe can be supported with reasons|She is *arguably* the best writer of her generation.|possibly, plausibly|
+galore|adj|existing in large quantities or abundance (placed after the noun)|The festival had food, music and fun *galore*.|aplenty, in abundance|scarce
+redundancy|n|the state of being unnecessary or more than is needed|Cutting every *redundancy* from the text made it much shorter.|superfluity, surplus, excess|necessity
+hasten|v|to make something happen sooner or more quickly|Stress can *hasten* the ageing process.|accelerate, speed up, hurry|delay, postpone
+murky|adj|not fully explained or understood; also dark and unclear|The origins of the rumour remain *murky*.|unclear, obscure, vague|clear, transparent
+destitute|adj|extremely poor, lacking even basic necessities|The war left thousands of families *destitute*.|impoverished, penniless|wealthy, affluent
+plethora|n|a large amount, often more than is needed|The internet offers a *plethora* of study advice, but not all of it is useful.|abundance, excess, glut|shortage, lack
+awry|adj|not happening as planned or expected; wrong|Our plans went *awry* when the flight was cancelled.|amiss, askew|on track
+blatantly|adv|in an obvious and open manner, without shame|He *blatantly* ignored the rules.|openly, flagrantly, shamelessly|secretly, discreetly
+perilous|adj|involving great risk or danger|The climbers began the *perilous* descent in the dark.|dangerous, hazardous, risky|safe, secure
+downright|adv|to an extreme degree, completely|The way he spoke to her was *downright* rude.|utterly, thoroughly|slightly, somewhat
+staggering|adj|causing great surprise or being extremely large|The project cost a *staggering* ten million dollars.|astonishing, astounding, shocking|unremarkable, modest
+impair|v|to make something weaker or less effective|Lack of sleep can *impair* your memory.|damage, weaken, diminish|improve, enhance
+haste|n|urgency to act quickly, often too quickly|In his *haste* to leave, he forgot his keys.|hurry, rush, speed|leisure
+morbid|adj|having an unhealthy interest in death or unpleasant things|She had a *morbid* fascination with crime stories.|gruesome, macabre, ghoulish|cheerful, wholesome
+implicitly|adv|in a way that is understood though not stated directly|The contract *implicitly* assumes that both sides will act in good faith.|indirectly, tacitly|explicitly, openly
+orthodox|adj|conforming to traditional or generally accepted beliefs|His views were too *orthodox* for the young reformers.|conventional, traditional|unorthodox, radical
+eternal|adj|lasting forever without end|They promised each other *eternal* friendship.|everlasting, perpetual, endless|temporary, fleeting
+forthcoming|adj|about to happen or appear|Details of the *forthcoming* album will be announced soon.|upcoming, imminent|
+elucidate|v|to make something clear and easy to understand|Could you *elucidate* what you meant by that?|clarify, explain, spell out|confuse, obscure
+havoc|n|great disorder and confusion|The storm wreaked *havoc* across the coast.|chaos, mayhem, devastation|order, calm
+fortify|v|to make something stronger or more secure|The villagers worked to *fortify* the old walls against attack.|strengthen, reinforce, bolster|weaken, undermine
+eradicate|v|to remove or destroy something completely|The campaign aims to *eradicate* the disease within ten years.|eliminate, wipe out, abolish|establish, create
+compelled|adj|forced to do something|I felt *compelled* to tell the truth.|obliged, forced, driven|free, unforced
+rudimentary|adj|basic and minimal, lacking complexity|He has only a *rudimentary* knowledge of French.|basic, primitive, elementary|advanced, sophisticated
+embody|v|to give tangible form to ideas or qualities|She seems to *embody* everything the school stands for.|personify, represent, symbolise|
+enduring|adj|lasting for a long time|Their *enduring* friendship survived many moves.|lasting, long-lasting, durable|short-lived, fleeting
+vigilant|adj|alert to signs of danger or trouble|Drivers must stay *vigilant* on icy roads.|watchful, alert, observant|careless, negligent
+outright|adj|complete and total, without any conditions|The plan was an *outright* failure.|total, absolute, utter|partial, qualified
+appalling|adj|causing shock or dismay|The prison conditions were *appalling*.|shocking, dreadful, horrifying|admirable, delightful
+juxtapose|v|to set things next to each other to show contrast|The artist likes to *juxtapose* bright colours with dull grey tones.|contrast, set side by side|
+dispel|v|to drive away fears or doubts|The doctor's words helped *dispel* her fears.|banish, dismiss, allay|fuel, cause
+preclude|v|to stop something from happening or someone from doing something|A knee injury may *preclude* him from playing this season.|prevent, rule out, exclude|allow, enable
+quandary|n|a difficult decision or choice; a state of uncertainty|She was in a *quandary* about which offer to accept.|dilemma, predicament, bind|
+utmost|adj|of the greatest possible degree|This matter is of the *utmost* importance.|greatest, maximum, extreme|slightest, minimal
+abundance|n|a large quantity or more than enough|The region has an *abundance* of fresh water.|plenty, profusion, plethora|scarcity, shortage
+solitude|n|the state of being alone, often peacefully|He enjoyed the *solitude* of the mountains.|isolation, seclusion, privacy|company, companionship
+midst|n|the condition of being surrounded by; the middle of something|She stayed calm in the *midst* of the chaos.|middle, centre, thick|edge, periphery
+cumbersome|adj|slow or complicated and therefore hard to manage|The old booking system was *cumbersome*.|unwieldy, awkward, clumsy|convenient, streamlined
+unveil|v|to introduce something new to the public|The company will *unveil* its new phone next week.|reveal, launch, present|conceal, hide
+tantamount|adj|equivalent in meaning or effect to something bad|Refusing to answer is *tantamount* to admitting guilt.|equivalent, equal, virtually the same|
+haphazard|adj|done without planning, order or care|The books were piled in a *haphazard* way.|random, disorganised, chaotic|systematic, orderly
+whistleblower|n|a person who exposes wrongdoing inside an organisation|The *whistleblower* revealed that the company had hidden its losses.|informant, insider|
+turmoil|n|a state of confusion, disorder or uncertainty|The country was in *turmoil* after the election.|chaos, unrest, upheaval|calm, peace
+fan the flames|v|to intensify or worsen an already difficult situation|His angry post only *fanned the flames* of the debate.|aggravate, inflame, stir up|defuse, calm down
+steal the show|v|to get the most attention at an event|The youngest dancer *stole the show*.|upstage, outshine|go unnoticed
+forge|v|to create something with effort and skill, like a relationship or a path|They managed to *forge* a strong partnership.|build, create, establish|destroy, break
+arouse|v|to evoke a strong reaction or response|The rumour *aroused* suspicion among the staff.|provoke, stir up, inflame|suppress, calm
+cease|v|to come to an end or stop existing|The fighting should *cease* by midnight.|stop, end, halt|begin, continue
+uphold|v|to maintain or defend something against opposition|The court *upheld* the original decision.|maintain, support, defend|overturn, undermine
+defy|v|to resist openly; to be impossible to explain or understand|The teenagers openly *defy* the curfew.|resist, challenge, disobey|obey, comply
+plant a seed|v|to start an idea or feeling in someone's mind|His comment *planted a seed* of doubt in her mind.|instil, sow|
+out of the woods|adj|past the most difficult stage|The patient is stable, but not yet *out of the woods*.|safe, in the clear|in trouble
+tooth and nail|adv|to fight or act with extreme effort and determination|They fought *tooth and nail* to save the library.|fiercely, ferociously|half-heartedly, weakly
+oil and water|n|two things that cannot mix or get along together|Those two are like *oil and water*; they never agree.|incompatible pair|hand in glove
+keep it under one's hat|v|to keep information secret from other people|Please *keep it under your hat* until the announcement.|keep secret, stay quiet|spill the beans
+bone of contention|n|a subject or issue over which there is disagreement|Money has always been a *bone of contention* between them.|point of dispute, sore point|common ground
+take the reins|v|to assume control or leadership of something|She will *take the reins* of the company in June.|take charge, take over|step down, hand over`.split('\n').filter(Boolean).map(l=>{const[w,p,d,e,s,a]=l.split('|');return{w,p,d,e,s:s||'',a:a||''}});
+if(!S.en)S.en={};['st','log','best'].forEach(k=>{S.en[k]=S.en[k]||{}});S.en.my=S.en.my||[];
+const EA=()=>ENW.concat(S.en.my||[]);
+const eg=w=>/ /.test(w.w)?'i':w.p;
+const eLs=s=>(s||'').split(',').map(x=>x.trim()).filter(Boolean);
+const eNd=s=>nd(String(s)).replace(/[’‘]/g,"'").replace(/\s+/g,' ');
+const esw=w=>S.en.st[w]||(S.en.st[w]={ok:0,bad:0});
+const eWeak=w=>{const x=S.en.st[w.w];return !!x&&x.bad>x.ok};
+const eLv=w=>{const x=S.en.st[w.w];return x?Math.max(0,Math.min(3,x.ok-x.bad)):0};
+const eHl=s=>esc(s).replace(/\*([^*]+)\*/,'<b>$1</b>');
+const eBlank=s=>esc(s).replace(/\*[^*]+\*/,'<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>');
+const sayE=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.92;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+const sayEn=i=>{const w=EA()[i];if(w)sayE(w.w)};
+const ET={cloze:16,def:14,word:14,syn:10,ant:10,type:28};
+const EM=[['mix','Включи мозг','12 заданий вперемешку: контекст, определения, синонимы, антонимы и письмо'],['cloze','Подбери по контексту','Вставь слово в предложение'],['def','Определение → слово','Английский через английский, без перевода'],['word','Слово → определение','Выбери верное значение'],['syn','Синоним','Найди слово с близким смыслом'],['ant','Антоним','Найди слово с противоположным смыслом'],['type','Напиши слово','По определению и подсказке'],['pairs','Пары','Слово и синоним на скорость'],['weak','Слабые слова','Только то, где ошибалась']];
+let E=null;
+function ePk(pool,used){const w=pool.map(x=>{const s=S.en.st[x.w];return(!s||s.bad>s.ok?3:1)*(used.includes(x)?.1:1)});let t=w.reduce((a,b)=>a+b,0)*Math.random();for(let i=0;i<pool.length;i++){t-=w[i];if(t<=0)return pool[i]}return pool[0]}
+const eOk=(w,type)=>type==='cloze'?!!w.e&&w.e.includes('*'):type==='syn'?eLs(w.s).length>0:type==='ant'?eLs(w.a).length>0:true;
+const eTok=w=>new Set([w.w,...eLs(w.s)].map(x=>x.toLowerCase()));
+const eRel=(a,b)=>{const x=eTok(a),y=eTok(b);for(const t of x)if(y.has(t))return true;return false};
+function eMk(type,pool,used){
+ pool=pool.filter(w=>eOk(w,type));if(!pool.length)return null;
+ const A=EA(),w=ePk(pool,used);let opts;
+ const cand=A.filter(x=>x!==w&&!eRel(x,w));
+ const ds=shf(cand.filter(x=>eg(x)===eg(w))).concat(shf(cand.filter(x=>eg(x)!==eg(w)))).slice(0,3);
+ if(type==='cloze'||type==='def')opts=shf([{t:w.w,ok:1},...ds.map(x=>({t:x.w}))]);
+ else if(type==='word')opts=shf([{t:w.d,ok:1},...ds.map(x=>({t:x.d}))]);
+ else if(type==='syn'||type==='ant'){
+  const bad=new Set([...eLs(w.s),...eLs(w.a),w.w].map(x=>x.toLowerCase()));
+  const good=eLs(w[type==='syn'?'s':'a']),ok=good[Math.random()*good.length|0];
+  const seen=new Set(),dst=[];
+  shf(A.filter(x=>x!==w&&eg(x)!==eg(w))).forEach(x=>{const c=[eLs(x.s)[0],eLs(x.a)[0]].filter(Boolean);const t=c[Math.random()*c.length|0];if(t&&!bad.has(t.toLowerCase())&&!seen.has(t.toLowerCase())&&dst.length<3){seen.add(t.toLowerCase());dst.push(t)}});
+  opts=shf([{t:ok,ok:1},...dst.map(t=>({t}))])}
+ return{type,w,opts,t:ET[type]}}
+function eStart(mode){
+ const A=EA(),pool=mode==='weak'?A.filter(eWeak):A;
+ if(mode==='weak'&&pool.length<4){alert('Слабых слов пока мало. Сыграй пару раундов, и они появятся.');return}
+ if(E)clearInterval(E.iv);
+ if(mode==='pairs')return epStart(pool.filter(w=>eLs(w.s).length));
+ const types=mode==='mix'||mode==='weak'?['cloze','def','syn','word','ant','cloze','type','syn','def','ant','cloze','word']:Array(12).fill(mode);
+ E={id:Date.now(),ph:'q',mode,pool,types,i:0,sc:0,combo:0,best:0,ok:0,bad:0,miss:[],used:[],ts:[],ans:null};
+ eNext()}
+function eNext(){
+ if(!E||E.ph!=='q')return;
+ if(E.i>=E.types.length)return eEnd();
+ const q=eMk(E.types[E.i],E.pool,E.used)||eMk('def',E.pool,E.used)||eMk('def',EA(),E.used);
+ E.q=q;E.used.push(q.w);E.ans=null;E.left=100;E.t0=Date.now();E.i++;
+ eUp();clearInterval(E.iv);E.iv=setInterval(eTick,50);
+ if(q.type==='type')setTimeout(()=>{const e=$('eti');if(e)e.focus()},40)}
+function eTick(){
+ if(!E||E.ph!=='q'||!$('ebox')){if(E)clearInterval(E.iv);return}
+ if(E.ans)return;
+ const left=Math.max(0,E.q.t-(Date.now()-E.t0)/1000);E.left=left/E.q.t*100;
+ const b=$('etb');if(b)b.style.width=E.left+'%';
+ if(left<=0)eAns(null)}
+function ePickO(i){if(E&&E.q&&E.q.opts)eAns(i)}
+function eAns(v){
+ if(!E||E.ph!=='q'||E.ans)return;
+ const q=E.q,el=(Date.now()-E.t0)/1000,id=E.id,ix=E.i;let ok=false;
+ if(v!==null)ok=q.type==='type'?eNd(v)===eNd(q.w.w):!!q.opts[v].ok;
+ E.ans={v,ok};clearInterval(E.iv);
+ const st=esw(q.w.w);
+ if(ok){st.ok++;E.ok++;E.combo++;E.best=Math.max(E.best,E.combo);E.sc+=Math.round((10+Math.max(0,q.t-el)*2)*Math.min(4,1+Math.floor(E.combo/3)));E.ts.push(el)}
+ else{st.bad++;E.bad++;E.combo=0;E.miss.push(q.w)}
+ if(S.en.snd)sayE(q.w.w);
+ eUp();setTimeout(()=>{if(E&&E.id===id&&E.i===ix&&E.ph==='q')eNext()},ok?1500:3600)}
+function eEnd(){
+ clearInterval(E.iv);E.ph='done';const d=today();S.en.log[d]=(S.en.log[d]||0)+1;
+ if(E.sc>(S.en.best[E.mode]||0)){S.en.best[E.mode]=E.sc;E.rec=1}
+ save()}
+function eQuit(){if(E)clearInterval(E.iv);E=null;render()}
+function epStart(pool){
+ const ws=shf(pool).slice(0,6);
+ E={id:Date.now(),ph:'p',mode:'pairs',cards:shf(ws.flatMap(w=>[{k:w.w,t:w.w,s:1},{k:w.w,t:eLs(w.s)[0],s:0}])),sel:null,done:[],t0:Date.now(),bad:0};
+ E.iv=setInterval(()=>{if(!E||E.ph!=='p'||!$('ebox')){if(E)clearInterval(E.iv);return}const e=$('ept');if(e)e.textContent=((Date.now()-E.t0)/1000).toFixed(1)},100);
+ eUp()}
+function epTap(i){
+ if(!E||E.ph!=='p'||E.lock||E.done.includes(i)||E.sel===i)return;
+ if(E.sel===null){E.sel=i;return eUp()}
+ const a=E.cards[E.sel],b=E.cards[i];
+ if(a.k===b.k&&a.s!==b.s){
+  E.done.push(E.sel,i);esw(a.k).ok++;E.sel=null;
+  if(E.done.length===E.cards.length){clearInterval(E.iv);E.time=(Date.now()-E.t0)/1000;E.ph='done';const d=today();S.en.log[d]=(S.en.log[d]||0)+1;
+   if(!S.en.best.pairs||E.time<S.en.best.pairs){S.en.best.pairs=E.time;E.rec=1}return save()}
+  eUp()}
+ else{E.bad++;esw(a.k).bad++;esw(b.k).bad++;E.wrong=[E.sel,i];E.lock=1;E.sel=null;eUp();const id=E.id;setTimeout(()=>{if(E&&E.id===id){E.wrong=null;E.lock=0;eUp()}},650)}}
+function eUp(){const b=$('ebox');if(b)b.innerHTML=eHTML();const t=$('etiles');if(t)t.hidden=!!E&&E.ph!=='done'}
+function eHTML(){
+ if(!E)return '';
+ if(E.ph==='done')return E.mode==='pairs'?epDone():eDone();
+ if(E.ph==='p')return `<div class="c g"><div class="gh"><span>Найди пары: слово и синоним</span><span>ошибок ${E.bad}</span><span id="ept">0.0</span><button class="x" onclick="eQuit()">Выйти</button></div><div class="pg" style="margin-top:22px">${E.cards.map((c,i)=>`<button class="pc${E.done.includes(i)?' done':''}${E.sel===i?' sel':''}${E.wrong&&E.wrong.includes(i)?' wrong':''}" onclick="epTap(${i})">${esc(c.t)}</button>`).join('')}</div></div>`;
+ const q=E.q,a=E.ans,w=q.w,m=Math.min(4,1+Math.floor(E.combo/3));let lab,hint,sen=false;
+ if(q.type==='cloze'){hint='Какое слово подходит по смыслу? ('+esc(w.p)+')';lab=eBlank(w.e);sen=true}
+ else if(q.type==='def'){hint='Какое слово подходит под определение?';lab=esc(w.d);sen=true}
+ else if(q.type==='word'){hint='Что значит это слово? ('+esc(w.p)+')';lab=esc(w.w)}
+ else if(q.type==='syn'){hint='Выбери синоним';lab=esc(w.w)}
+ else if(q.type==='ant'){hint='Выбери антоним';lab=esc(w.w)}
+ else{hint='Напиши слово по определению';lab=esc(w.d);sen=true}
+ const mask=w.w.split(' ').map(t=>t[0]+'·'.repeat(Math.max(0,t.length-1))).join('   ');
+ const body=q.type==='type'?`<div class="mut" style="text-align:center;font:italic 30px var(--serif);letter-spacing:.14em;margin-bottom:12px">${esc(mask)}</div><input id="eti" class="ti" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="word" ${a?'disabled':''} value="${a?esc(a.v||''):''}" onkeydown="if(event.key==='Enter')eAns(this.value)"><div class="row" style="justify-content:center"><button class="pri" onclick="eAns($('eti').value)">Проверить</button></div>`
+  :`<div class="opts">${q.opts.map((o,i)=>`<button class="gopt${q.type==='word'?' sm2':''}${a?' lock':''}${a&&o.ok?' ok':''}${a&&a.v===i&&!o.ok?' bad':''}" onclick="ePickO(${i})"><kbd>${i+1}</kbd>${esc(o.t)}</button>`).join('')}</div>`;
+ const fb=a?`<div class="fb ${a.ok?'ok':'bad'}"><b style="font:400 24px var(--serif)">${esc(w.w)}</b> <span class="chip">${esc(w.p)}</span>${a.v===null?' <span class="chip late">время вышло</span>':''}<div>${esc(w.d)}</div>${w.e?`<div class="mut sm" style="margin-top:4px">${eHl(w.e)}</div>`:''}${w.s?`<div class="sm" style="margin-top:6px">≈ ${esc(w.s)}</div>`:''}${w.a?`<div class="sm">≠ ${esc(w.a)}</div>`:''}<div class="row"><button onclick="sayE('${esc(w.w).replace(/'/g,"\\'")}')">Звук</button><button class="pri" onclick="eNext()">Дальше →</button></div></div>`:'';
+ return `<div class="c g"><div class="gh"><span>${E.i} из ${E.types.length}</span><span>серия ${E.combo}${m>1?' ×'+m:''}</span><span>${E.sc}</span><button class="x" onclick="eQuit()">Выйти</button></div><div class="tbw"><i id="etb" style="width:${a?E.left||0:100}%"></i></div><div class="gq"><div class="hl">${hint}</div><div class="gw${sen?' sen':''}">${lab}</div></div>${body}${fb}</div>`}
+function eDone(){
+ const n=E.ok+E.bad,pct=n?Math.round(E.ok/n*100):0,avg=E.ts.length?(E.ts.reduce((a,b)=>a+b,0)/E.ts.length).toFixed(1):'–',ms=[...new Set(E.miss)],A=EA();
+ return `<div class="c g" style="margin-bottom:18px"><div class="gh"><span>Раунд окончен</span><span></span><button class="x" onclick="eQuit()">Закрыть</button></div>
+ <div class="res" style="align-items:flex-end"><div><div class="sc">${E.sc}</div>очков${E.rec?' · <b style="display:inline;font-size:inherit">новый рекорд</b>':''}</div><div><b>${pct}%</b>точность</div><div><b>${E.best}</b>лучшая серия</div><div><b>${avg}</b>секунд в среднем</div></div>
+ ${ms.length?`<h2 style="margin-top:24px">Повтори эти слова</h2>${ms.map(w=>`<div class="vr"><div class="vw">${esc(w.w)}</div><div class="vt">${esc(w.d)}</div><button onclick="sayEn(${A.indexOf(w)})">Звук</button></div>`).join('')}`:'<p class="mut" style="margin-top:18px">Без ошибок. Мозг разогрет.</p>'}
+ <div class="row"><button class="pri" onclick="eStart('${E.mode}')">Ещё раз</button><button onclick="eQuit()">К выбору</button></div></div>`}
+function epDone(){return `<div class="c g" style="margin-bottom:18px"><div class="gh"><span>Все пары найдены</span><span></span><button class="x" onclick="eQuit()">Закрыть</button></div><div class="res"><div><div class="sc">${E.time.toFixed(1)}</div>секунд${E.rec?' · <b style="display:inline;font-size:inherit">новый рекорд</b>':''}</div><div><b>${E.bad}</b>ошибок</div></div><div class="row"><button class="pri" onclick="eStart('pairs')">Ещё раз</button><button onclick="eQuit()">К выбору</button></div></div>`}
+function enStreak(){let n=0,d=today();if(!S.en.log[d])d=addD(d,-1);while(S.en.log[d]){n++;d=addD(d,-1)}return n}
+const eRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+function bulkEn(){
+ const n=get('eb').split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a.length>=2&&a[0]&&a[1]).map(a=>{let e=a[2]||'';if(e&&!e.includes('*'))e=e.replace(new RegExp('('+eRe(a[0])+')','i'),'*$1*');return{w:a[0],p:'своё',d:a[1],e,s:a[3]||'',a:a[4]||''}});
+ if(n.length){S.en.my.push(...n);save()}}
+function delEn(i){S.en.my.splice(i,1);save()}
+function english(){
+ const A=EA(),st=S.en.st,run=E&&(E.ph==='q'||E.ph==='p');
+ const learned=A.filter(w=>st[w.w]&&st[w.w].ok>=3&&st[w.w].ok>st[w.w].bad).length,weak=A.filter(eWeak).length;
+ const pc=A.length?Math.round(learned/A.length*100):0;
+ const wi=Math.floor(Date.parse(today())/864e5)%A.length,wd=A[wi];
+ return `<div class="eh"><div><div class="qk">C1 · C2 · разминка перед работой</div><h1>English <em>warm-up</em></h1><p class="sub" style="color:rgba(255,255,255,.82);max-width:520px">Всё по-английски: подбираешь слово по контексту, ищешь определения, синонимы и антонимы. Три минуты утром, и слова остаются в голове.</p><div class="row" style="margin-top:16px"><span class="ec">1 · слово дня</span><span class="ec">2 · «Включи мозг»</span><span class="ec">3 · слабые слова</span></div></div><div class="er" style="--p:${pc*3.6}deg"><div><b>${pc}%</b><span>выучено</span></div></div></div>
+ <div class="sg"><div class="c"><b>${S.en.log[today()]||0}</b><span>раундов сегодня</span></div><div class="c"><b>${enStreak()}</b><span>дней подряд</span></div><div class="c"><b>${learned}<small style="font-size:20px;color:var(--mut)"> / ${A.length}</small></b><span>слов выучено</span></div><div class="c"><b>${weak}</b><span>слабых слов</span></div></div>
+ <div id="ebox">${eHTML()}</div>
+ <div id="etiles" ${run?'hidden':''}>
+  <div class="tiles">${EM.map(([k,n,d])=>{const b=S.en.best[k],rec=b?(k==='pairs'?'рекорд '+(+b).toFixed(1)+' с':'рекорд '+b):'';
+   return k==='mix'?`<button class="tile lead" onclick="eStart('mix')"><div><h3>${n}</h3><p>${d}</p><p>${rec}</p></div><span class="go">Старт</span></button>`:`<button class="tile" onclick="eStart('${k}')"><h3>${n}</h3><p class="mut sm">${d}</p><p class="sm" style="color:var(--amber)">${rec}</p></button>`}).join('')}</div>
+  <div class="row" style="margin:14px 0 0"><label class="dl"><input type="checkbox" ${S.en.snd?'checked':''} onchange="S.en.snd=this.checked;save()"><span>Озвучивать ответы</span></label><span class="mut sm">Клавиши 1, 2, 3, 4 выбирают ответ</span></div></div>
+ <div class="grid" style="margin-top:20px"><div class="c s7 wod"><div class="qk" style="color:var(--amber)">Слово дня</div><div class="wdw">${esc(wd.w)} <span class="chip">${esc(wd.p)}</span><button onclick="sayEn(${wi})" aria-label="звук">Звук</button></div><p style="font-size:17px;margin:8px 0">${esc(wd.d)}</p><p class="quote" style="font-size:21px">${eHl(wd.e)}</p><div style="margin-top:10px">${eLs(wd.s).map(x=>`<span class="chip ok">≈ ${esc(x)}</span>`).join('')}${eLs(wd.a).map(x=>`<span class="chip late">≠ ${esc(x)}</span>`).join('')}</div></div>
+ <div class="c s5"><h2>Как слова запоминаются</h2><p class="mut sm">Слова, где ты ошибалась, выпадают втрое чаще. Слово считается выученным после трёх верных ответов. Один и тот же смысл проверяется по-разному: в предложении, через определение, синоним и антоним, а потом письмом. Так слово запоминается быстрее, чем при простом переводе.</p></div></div>
+ <div class="c" style="margin-top:20px"><div class="mh"><h2>Словарь</h2><span class="mut sm">${A.length} слов и выражений</span></div>
+  <div class="row" style="margin:0 0 8px"><input placeholder="Поиск по слову или определению" oninput="vf(this.value)"><button onclick="vall=!vall;render()">${vall?'Свернуть':'Показать все'}</button></div>
+  ${A.map((w,i)=>`<div class="vr" data-s="${esc(nd(w.w+' '+w.d))}" data-n="${i}" ${i>=24&&!vall?'hidden':''}><div class="vw">${esc(w.w)} <span class="chip">${esc(w.p)}</span>${eWeak(w)?' <span class="chip late">слабое</span>':''}<span class="md">${[0,1,2].map(k=>`<i class="${eLv(w)>k?'on':''}"></i>`).join('')}</span></div><div class="vt">${esc(w.d)}</div><div class="ve">${eHl(w.e)}</div><button onclick="sayEn(${i})">Звук</button>${i>=ENW.length?`<button class="x" onclick="delEn(${i-ENW.length})">×</button>`:''}</div>`).join('')}</div>
+ <div class="c" style="margin-top:18px"><h2>Добавить свои слова</h2><textarea id="eb" rows="4" placeholder="word | definition | example sentence | synonym, synonym | antonym&#10;Синонимы и антонимы можно не писать" style="width:100%;background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:12px;padding:10px;color:inherit;font:14px var(--sans)"></textarea><div class="row"><button class="pri" onclick="bulkEn()">Добавить</button><span class="mut sm">Одно слово на строку, части через « | »</span></div></div>`}
+addEventListener('keydown',e=>{if(!E||E.ph!=='q'||!$('ebox')||E.ans||E.q.type==='type')return;const n=+e.key;if(n>=1&&n<=4)ePickO(n-1)});
 addEventListener('keydown',e=>{if(!G||G.ph!=='q'||!$('gbox')||G.ans||G.q.type==='type')return;const n=+e.key;if(n>=1&&n<=4)gPick(n-1)});
 window.addEventListener('hashchange',render);render();
 </script>
